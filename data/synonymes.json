@@ -1,0 +1,38 @@
+{
+  "description": "Synonymes utilisés pour élargir la recherche. Une expression reconnue dans la question active tout son groupe.",
+  "groupes": [
+    ["hors ligne", "hors connexion", "offline"],
+    ["internet", "connexion", "réseau", "wifi", "wi-fi", "4g"],
+    ["téléphone", "portable", "smartphone", "mobile"],
+    ["application", "appli", "app"],
+    ["confidentialité", "vie privée", "données personnelles", "privacy", "private"],
+    ["voix", "audio", "oral"],
+    ["installer", "télécharger", "écran d'accueil"],
+
+    ["musée", "museum", "galerie"],
+    ["salle", "salles", "pièce", "espace", "rooms"],
+    ["visite", "parcours", "tour", "balade"],
+    ["exposition", "expo", "collection"],
+    ["éphémère", "temporaire", "du moment"],
+    ["réussite", "réussites", "succès", "exploit", "découverte", "invention", "innovation", "avancée"],
+    ["réel", "vrai", "véridique", "authentique"],
+    ["imaginé", "inventé", "fictif", "faux", "fiction"],
+    ["futur", "avenir", "demain"],
+    ["gratuit", "tarif", "prix", "payant", "billet"],
+    ["accessible", "accessibilité", "handicap", "handicapé"],
+
+    ["polio", "poliomyélite", "poliovirus"],
+    ["paludisme", "malaria", "palu"],
+    ["vaccin", "vaccination", "vacciner"],
+    ["ARN messager", "ARNm", "mRNA"],
+    ["covid", "covid-19", "coronavirus"],
+    ["climat", "réchauffement", "changement climatique"],
+    ["Sahel", "désert", "désertification", "Sahara"],
+    ["trou noir", "trous noirs", "black hole"],
+    ["télescope", "James Webb", "JWST"],
+    ["comète", "Philae", "Rosetta", "Tchouri"],
+    ["argent mobile", "M-Pesa", "paiement mobile", "mobile money"],
+    ["IA", "intelligence artificielle", "AI"],
+    ["Nuit de l'Info", "N2I", "nuit de l'informatique"]
+  ]
+}

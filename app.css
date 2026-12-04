@@ -1,0 +1,115 @@
+/*
+ * Le musée des réussites de l'Humanité : styles de l'application (le guide Sésame a les siens, dans son Shadow DOM).
+ * Parti pris : clair et aéré, comme un cartel de musée. Polices de l'appareil uniquement (0 octet à télécharger),
+ * propriétés logiques partout (l'arabe se lit de droite à gauche), sens jamais porté par la couleur seule.
+ */
+:root {
+  --papier: #fbfaf6; --encre: #14201b; --doux: #46564e; --trait: #d9e2dc;
+  --vert: #0b6e4f; --vert-fonce: #084c37; --vert-clair: #e9f4ee; --or: #f2b705;
+  --ambre-fond: #fff5d9; --ambre-texte: #6b4a00;
+  --titre: "Iowan Old Style", "Palatino Linotype", Palatino, "Book Antiqua", Georgia, serif;
+  --texte: system-ui, -apple-system, "Segoe UI", Roboto, "Noto Sans", sans-serif;
+  /* Une coche dessinée, réutilisée comme masque : pas de caractère spécial à la place d'une icône. */
+  --coche: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 20 20'%3E%3Cpath d='M4 10.5l4 4 8-9' fill='none' stroke='%23000' stroke-width='2.4' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E");
+}
+:lang(ar) { --titre: "Geeza Pro", "Noto Naskh Arabic", "Traditional Arabic", "Segoe UI", Tahoma, serif; }
+* { box-sizing: border-box; }
+html { accent-color: var(--vert); }
+body { margin: 0; font: 1.0625rem/1.6 var(--texte); color: var(--encre); background: var(--papier); }
+::selection { background: #cfe9de; color: var(--encre); }
+a { color: var(--vert-fonce); text-decoration-thickness: 1px; text-underline-offset: .2em; }
+a:hover { text-decoration-thickness: 2px; }
+:focus-visible { outline: 3px solid var(--or); outline-offset: 3px; border-radius: 4px; }
+h1, h2, h3 { font-family: var(--titre); font-weight: 600; text-wrap: balance; }
+p { max-width: 68ch; }
+
+/* Lien d'évitement : visible seulement au clavier */
+.evitement { position: absolute; inset-inline-start: 12px; top: -64px; z-index: 10; padding: 10px 16px; border-radius: 999px; background: var(--vert); color: #fff; font-weight: 600; }
+.evitement:focus { top: 12px; }
+.invisible { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
+
+.entete, main, .pied { width: min(100% - 2.5rem, 66rem); margin-inline: auto; }
+
+/* En-tête : le titre porte la page, sur le papier, sans aplat */
+.entete { padding-block: 1.25rem 2.5rem; }
+.reglages { display: flex; flex-wrap: wrap; justify-content: flex-end; gap: .4rem; margin-bottom: clamp(1.5rem, 6vw, 4rem); }
+.reglage { min-height: 44px; min-width: 44px; padding: .3rem .9rem; border: 1px solid var(--trait); border-radius: 999px; background: transparent; color: var(--encre); font: inherit; font-size: .95rem; cursor: pointer; }
+.reglage:hover { border-color: var(--vert); }
+.reglage[aria-pressed="true"] { background: var(--encre); border-color: var(--encre); color: var(--papier); }
+select.reglage { background: var(--papier); }
+.entete h1 { margin: 0; max-width: 16ch; font-size: clamp(2.2rem, 7vw, 4rem); line-height: 1.05; letter-spacing: -.02em; color: var(--vert-fonce); }
+:lang(ar) .entete h1 { letter-spacing: 0; line-height: 1.3; }
+.entete h1:first-child { margin-top: clamp(1.5rem, 6vw, 4rem); }   /* page sans réglages (le guide) : même respiration */
+.chapeau { margin: 1rem 0 0; font-size: clamp(1.1rem, 2.2vw, 1.3rem); color: var(--doux); }
+.etat-page { display: inline-flex; align-items: center; gap: .5rem; margin-top: 1.25rem; font-size: .95rem; color: var(--doux); }
+.etat-page::before { content: ""; width: .6rem; height: .6rem; border-radius: 50%; background: #1f9d6b; }
+.etat-page.hors-ligne::before { background: #d97a00; }
+
+main { padding-bottom: 7rem; }
+main:focus { outline: none; }
+section[id], article[id] { scroll-margin-top: 6rem; }
+h2 { margin: 0 0 .75rem; font-size: clamp(1.5rem, 3.4vw, 2rem); line-height: 1.2; }
+.note { color: var(--doux); font-size: .95rem; overflow-wrap: anywhere; }
+
+/* Boutons : une action principale pleine, les autres légères */
+.boutons { display: flex; flex-wrap: wrap; gap: .5rem; }
+.bouton { min-height: 44px; padding: .5rem 1.1rem; border: 1px solid var(--vert); border-radius: 999px; background: transparent; color: var(--vert-fonce); font: inherit; font-weight: 600; cursor: pointer; transition: background-color .2s; }
+.bouton:hover { background: var(--vert-clair); }
+.bouton.plein { background: var(--vert); color: #fff; }
+.bouton.plein:hover { background: var(--vert-fonce); }
+.bouton[disabled] { opacity: .45; cursor: default; }
+.bouton[hidden] { display: none; }
+
+/* Accueil : les visites guidées */
+.accueil { padding-block: 2rem 2.5rem; border-block: 1px solid var(--trait); }
+.accueil .boutons { margin-block: 1.25rem; }
+.legende { display: grid; gap: .5rem; margin: 1rem 0 0; padding: 0; list-style: none; color: var(--doux); }
+.pret { display: flex; align-items: center; gap: .5rem; color: var(--vert-fonce); }
+.pret[hidden] { display: none; }
+.pret::before, .oeuvre.vue h3::after { content: ""; flex: none; width: 1em; height: 1em; background: var(--vert); -webkit-mask: var(--coche) center / contain no-repeat; mask: var(--coche) center / contain no-repeat; }
+
+/* Étiquettes : le texte dit la nature de la réussite ; la couleur et le contour ne font que le souligner */
+.etiquette { display: inline-block; margin: 0; padding: .1rem .7rem; border-radius: 999px; font-size: .82rem; font-weight: 600; }
+.etiquette.reel { background: var(--vert-clair); color: var(--vert-fonce); border: 1px solid #b9d8ca; }
+.etiquette.imagine { background: var(--ambre-fond); color: var(--ambre-texte); border: 1px dashed #b98a1c; }
+
+/* Salles : des sections ouvertes ; chaque réussite se lit comme un cartel, avec son année */
+.salle { padding-top: 3.5rem; }
+.oeuvres { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 24rem), 1fr)); column-gap: 3rem; align-items: start; }
+.oeuvre { display: flex; flex-direction: column; align-items: flex-start; gap: .6rem; margin-inline: -1rem; padding: 1.5rem 1rem 1.75rem; border-top: 1px solid var(--trait); border-radius: 0 0 14px 14px; transition: background-color .6s cubic-bezier(.16, 1, .3, 1); }
+.oeuvre:focus { outline: none; }
+.annee { margin: 0; font: 600 1.6rem/1 var(--titre); font-variant-numeric: tabular-nums; color: var(--vert); }
+.oeuvre .entree { display: flex; flex-wrap: wrap; align-items: center; gap: .75rem; }
+.oeuvre h3 { margin: 0; font-size: 1.3rem; line-height: 1.25; }
+.oeuvre.vue h3::after { display: inline-block; margin-inline-start: .4em; vertical-align: -.1em; }
+.oeuvre p { margin: 0; }
+.oeuvre .boutons { margin-top: .4rem; }
+.oeuvre .bouton { border-color: var(--trait); font-weight: 500; }
+.oeuvre .bouton:hover { border-color: var(--vert); }
+.oeuvre.en-cours { background: var(--vert-clair); border-top-color: var(--vert); }
+
+/* Visite guidée en cours : une barre claire qui reste en haut de l'écran */
+.visite { position: sticky; top: .75rem; z-index: 5; margin-top: 1.5rem; padding: 1rem 1.25rem; border: 1px solid var(--trait); border-radius: 18px; background: #fff; box-shadow: 0 10px 28px -14px rgba(20, 32, 27, .3); }
+.visite[hidden] { display: none; }
+.visite-etape { margin: 0 0 .75rem; font-weight: 600; }
+
+/* Aide et pied de page */
+.aide { margin-top: 4rem; padding-top: 2.5rem; border-top: 1px solid var(--trait); }
+.aide .boutons { margin-block: 1.25rem; }
+.pied { padding-block: 1.5rem 6rem; border-top: 1px solid var(--trait); color: var(--doux); font-size: .95rem; }
+.pied p { margin: 0; }
+
+/* Page du guide (guide.html) : même papier, sections simples */
+.carte { padding-block: 1.75rem; border-top: 1px solid var(--trait); }
+.carte h2 { font-size: 1.4rem; }
+code, pre { font-family: ui-monospace, "Cascadia Mono", Consolas, monospace; font-size: .9em; }
+
+/* Contraste élevé : noir sur blanc, contours francs */
+html[data-contraste="1"] { --papier: #fff; --encre: #000; --doux: #000; --trait: #000; --vert: #000; --vert-fonce: #000; --vert-clair: #fff; --ambre-fond: #fff; --ambre-texte: #000; }
+html[data-contraste="1"] .etiquette, html[data-contraste="1"] .oeuvre .bouton { border-color: #000; }
+html[data-contraste="1"] .oeuvre.en-cours { outline: 3px solid #000; }
+html[data-contraste="1"] .oeuvre, html[data-contraste="1"] .accueil, html[data-contraste="1"] .visite { border-width: 2px; }
+html[data-contraste="1"] a { text-decoration-thickness: 2px; }
+html[data-contraste="1"] .etat-page::before { background: #000; }
+
+@media (prefers-reduced-motion: reduce) { * { scroll-behavior: auto !important; transition: none !important; } }

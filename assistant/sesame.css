@@ -1,0 +1,228 @@
+/* Sésame — styles du widget (chargés dans le Shadow DOM : aucun impact sur l'application hôte). */
+
+:host { all: initial; }
+
+.sesame {
+  --vert: #0b6e4f;
+  --vert-fonce: #084c37;
+  --vert-clair: #e7f3ee;
+  --or: #f2b705;
+  --encre: #1b1f23;
+  --gris: #4f5b66;
+  --fond: #ffffff;
+  --fond-doux: #f4f7f5;
+  --bord: #cfd9d3;
+  --ambre-fond: #fff4d6;
+  --ambre-texte: #7a4b00;
+  --rouge-fond: #fdeceb;
+  --rouge-texte: #9b1c14;
+  --sesame-echelle: 1;
+  font-family: system-ui, -apple-system, "Segoe UI", Roboto, "Noto Sans", Tahoma, sans-serif;
+  font-size: calc(16px * var(--sesame-echelle));
+  line-height: 1.5;
+  color: var(--encre);
+}
+
+.sesame[data-contraste="1"] {
+  --vert: #000000;
+  --vert-fonce: #000000;
+  --vert-clair: #ffffff;
+  --encre: #000000;
+  --gris: #000000;
+  --fond: #ffffff;
+  --fond-doux: #ffffff;
+  --bord: #000000;
+  --ambre-fond: #ffffff;
+  --ambre-texte: #000000;
+  --rouge-fond: #ffffff;
+  --rouge-texte: #000000;
+}
+.sesame[data-contraste="1"] .sesame-carte,
+.sesame[data-contraste="1"] .sesame-panneau,
+.sesame[data-contraste="1"] .sesame-badge { border-width: 2px; }
+
+.sesame *, .sesame *::before, .sesame *::after { box-sizing: border-box; }
+
+.sesame-invisible {
+  position: absolute !important; width: 1px; height: 1px; padding: 0; margin: -1px;
+  overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; border: 0;
+}
+
+/* Spécificité nulle (:where) : les couleurs des boutons définies plus bas restent prioritaires. */
+:where(.sesame) button, :where(.sesame) select, :where(.sesame) input { font: inherit; color: inherit; }
+.sesame :focus-visible { outline: 3px solid var(--or); outline-offset: 2px; }
+.sesame[data-contraste="1"] :focus-visible { outline-color: #000; box-shadow: 0 0 0 6px #ffd400; }
+
+/* Bouton flottant */
+.sesame-lanceur {
+  position: fixed; inset-block-end: 16px; inset-inline-end: 16px; z-index: 2147483000;
+  display: inline-flex; align-items: center; gap: 8px;
+  min-height: 56px; padding: 0 20px 0 16px; border: 0; border-radius: 28px;
+  background: var(--vert); color: #fff; font-weight: 700; cursor: pointer;
+  box-shadow: 0 6px 20px rgba(0, 0, 0, .25);
+}
+.sesame-lanceur:hover { background: var(--vert-fonce); }
+.sesame-lanceur svg { flex: none; }
+
+/* Panneau */
+.sesame-panneau {
+  position: fixed; inset-block-end: 84px; inset-inline-end: 16px; z-index: 2147483001;
+  display: flex; flex-direction: column;
+  width: min(430px, calc(100vw - 32px)); height: min(700px, calc(100vh - 110px));
+  background: var(--fond); border: 1px solid var(--bord); border-radius: 16px;
+  box-shadow: 0 12px 40px rgba(0, 0, 0, .25); overflow: hidden;
+}
+.sesame-panneau[hidden] { display: none; }
+
+.sesame-entete {
+  display: flex; align-items: center; justify-content: space-between; gap: 8px;
+  padding: 10px 12px; background: var(--vert); color: #fff;
+}
+.sesame-identite { display: flex; align-items: center; gap: 10px; min-width: 0; }
+.sesame-logo { display: inline-flex; padding: 6px; border-radius: 10px; background: rgba(255, 255, 255, .15); }
+.sesame-titre { margin: 0; font-size: 1.15em; line-height: 1.2; }
+.sesame-etat { margin: 2px 0 0; font-size: .85em; }
+.sesame-point { display: inline-block; width: 10px; height: 10px; margin-inline-end: 6px; border-radius: 50%; background: #3ddc84; vertical-align: middle; }
+.sesame[data-en-ligne="0"] .sesame-point { background: #ff9f1a; }
+.sesame-fermer {
+  min-width: 44px; min-height: 44px; border: 0; border-radius: 10px;
+  background: transparent; color: #fff; font-size: 1.6em; line-height: 1; cursor: pointer;
+}
+.sesame-fermer:hover { background: rgba(255, 255, 255, .15); }
+
+/* Barre d'outils */
+.sesame-outils {
+  display: flex; flex-wrap: wrap; gap: 6px; align-items: center;
+  padding: 8px 12px; border-bottom: 1px solid var(--bord); background: var(--fond-doux);
+}
+.sesame-langue, .sesame-outil {
+  min-height: 40px; padding: 4px 10px; border: 1px solid var(--bord); border-radius: 8px;
+  background: var(--fond); cursor: pointer;
+}
+.sesame-outil[aria-pressed="true"], .sesame-outil[aria-expanded="true"] { background: var(--vert); color: #fff; border-color: var(--vert); }
+
+/* Fil */
+.sesame-fil {
+  flex: 1 1 auto; overflow-y: auto; padding: 12px; display: flex; flex-direction: column; gap: 10px;
+  overscroll-behavior: contain;
+}
+.sesame-msg { max-width: 92%; }
+.sesame-msg-vous {
+  align-self: flex-end; padding: 8px 12px; border-radius: 14px; border-end-end-radius: 4px;
+  background: var(--vert); color: #fff; white-space: pre-wrap; overflow-wrap: anywhere;
+}
+.sesame[data-contraste="1"] .sesame-msg-vous { background: #000; }
+.sesame-msg-bot { align-self: flex-start; }
+.sesame-texte { margin: 0 0 6px; white-space: pre-wrap; overflow-wrap: anywhere; }
+.sesame-alerte { padding: 8px 10px; border-radius: 10px; background: var(--ambre-fond); color: var(--ambre-texte); }
+
+.sesame-carte {
+  padding: 12px; border: 1px solid var(--bord); border-radius: 12px; background: var(--fond-doux);
+}
+.sesame-carte-titre { margin: 4px 0 6px; font-size: 1.02em; }
+.sesame-badge {
+  display: inline-block; margin: 0 0 4px; padding: 2px 8px; border-radius: 999px;
+  font-size: .8em; font-weight: 700; border: 1px solid transparent;
+}
+.sesame-badge-haute, .sesame-badge-choisie { background: var(--vert-clair); color: var(--vert-fonce); border-color: var(--vert); }
+.sesame-badge-moyenne { background: var(--ambre-fond); color: var(--ambre-texte); border-color: #e0a100; }
+.sesame-badge-faible { background: var(--rouge-fond); color: var(--rouge-texte); border-color: #e3a29d; }
+.sesame-badge-ia { background: #eef0ff; color: #2b2f8f; border-color: #8f95e6; }
+.sesame[data-contraste="1"] .sesame-badge { background: #fff; color: #000; border-color: #000; }
+
+.sesame-note { margin: 6px 0; color: var(--gris); font-size: .92em; }
+.sesame-meta { margin: 4px 0 0; color: var(--gris); font-size: .8em; }
+.sesame-source { margin: 8px 0 0; font-size: .85em; color: var(--gris); overflow-wrap: anywhere; }
+.sesame-source a { color: var(--vert-fonce); font-weight: 600; }
+.sesame[data-contraste="1"] .sesame-source a { color: #000; text-decoration: underline 2px; }
+
+.sesame-details, .sesame-pourquoi { margin-top: 6px; font-size: .92em; }
+.sesame-details summary, .sesame-pourquoi summary { cursor: pointer; color: var(--vert-fonce); font-weight: 600; min-height: 32px; }
+.sesame-pourquoi ul { margin: 4px 0 0; padding-inline-start: 18px; color: var(--gris); }
+
+.sesame-actions { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 8px; }
+.sesame-action {
+  min-height: 40px; padding: 4px 12px; border: 1px solid var(--vert); border-radius: 8px;
+  background: var(--fond); color: var(--vert-fonce); font-weight: 600; cursor: pointer;
+}
+.sesame-action:hover { background: var(--vert-clair); }
+.sesame-action[disabled] { opacity: .55; cursor: default; }
+.sesame-action[hidden] { display: none; }
+
+.sesame-ia { margin-top: 10px; padding-top: 8px; border-top: 1px dashed var(--bord); }
+
+/* Suggestions et propositions */
+.sesame-suggestions { padding: 0 12px; }
+.sesame-suggestions-titre { margin: 0 0 4px; font-size: .85em; color: var(--gris); font-weight: 600; }
+.sesame-puces { list-style: none; display: flex; flex-wrap: wrap; gap: 6px; margin: 4px 0 8px; padding: 0; }
+.sesame-puce {
+  min-height: 40px; padding: 6px 12px; border: 1px solid var(--vert); border-radius: 999px;
+  background: var(--fond); color: var(--vert-fonce); cursor: pointer; text-align: start;
+}
+.sesame-puce:hover { background: var(--vert-clair); }
+
+/* Réponses possibles pendant la frappe */
+.sesame-direct { padding: 6px 12px 0; border-top: 1px solid var(--bord); background: var(--fond); }
+.sesame-direct[hidden] { display: none; }
+.sesame-direct-titre { margin: 0 0 4px; font-size: .8em; font-weight: 700; color: var(--gris); }
+.sesame-direct-liste { list-style: none; margin: 0; padding: 0; display: flex; flex-direction: column; gap: 4px; }
+.sesame-direct-choix {
+  width: 100%; min-height: 40px; padding: 6px 10px; text-align: start; cursor: pointer;
+  border: 1px solid var(--bord); border-radius: 10px; background: var(--fond-doux); color: var(--encre);
+}
+.sesame-direct-choix:hover, .sesame-direct-choix:focus-visible { border-color: var(--vert); background: var(--vert-clair); }
+.sesame-flux:empty { display: none; }
+.sesame-flux::after { content: "▍"; color: var(--vert); }
+
+/* Saisie */
+.sesame-saisie { display: flex; gap: 6px; padding: 10px 12px; border-top: 1px solid var(--bord); }
+.sesame-champ {
+  flex: 1 1 auto; min-width: 0; min-height: 48px; padding: 8px 12px;
+  border: 2px solid var(--bord); border-radius: 12px; background: var(--fond);
+}
+.sesame-champ:focus { border-color: var(--vert); outline: none; }
+.sesame-micro, .sesame-envoyer {
+  flex: none;
+  min-width: 48px; min-height: 48px; border-radius: 12px; cursor: pointer;
+}
+.sesame-micro { border: 2px solid var(--bord); background: var(--fond); display: inline-flex; align-items: center; justify-content: center; }
+.sesame-micro[hidden] { display: none; }
+.sesame-micro[disabled] { opacity: .45; cursor: not-allowed; }
+.sesame-micro.sesame-actif { border-color: #d92d20; color: #fff; background: #d92d20; }
+.sesame-envoyer { padding: 0 16px; border: 0; background: var(--vert); color: #fff; font-weight: 700; }
+.sesame-envoyer:hover { background: var(--vert-fonce); }
+
+.sesame-pied { margin: 0; padding: 0 12px 10px; font-size: .8em; color: var(--gris); }
+.sesame-lien { padding: 0; border: 0; background: none; color: var(--vert-fonce); text-decoration: underline; cursor: pointer; min-height: 24px; }
+
+/* Mesures */
+.sesame-mesures {
+  max-height: 45%; overflow-y: auto; padding: 10px 12px; border-top: 2px solid var(--vert);
+  background: var(--fond-doux); font-size: .85em;
+}
+.sesame-mesures h3 { margin: 0 0 6px; font-size: 1em; }
+.sesame-mesures dl { margin: 0; display: grid; grid-template-columns: minmax(120px, 40%) 1fr; gap: 4px 10px; }
+.sesame-mesures dt { font-weight: 700; }
+.sesame-mesures dd { margin: 0; overflow-wrap: anywhere; }
+
+/* Téléphones : plein écran */
+@media (max-width: 600px) {
+  .sesame-panneau {
+    inset: 0; width: 100%; max-width: 100%; height: 100%; border-radius: 0; border: 0;
+  }
+  .sesame-outils { padding: 6px 8px; gap: 4px; }
+  .sesame-langue, .sesame-outil { padding: 4px 8px; }
+  .sesame-envoyer { padding: 0 12px; }
+  .sesame-ouvert .sesame-lanceur { display: none; }
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .sesame-msg { animation: sesame-apparition .15s ease-out; }
+  .sesame-micro.sesame-actif { animation: sesame-pulsation 1s ease-in-out infinite; }
+  @keyframes sesame-pulsation { 50% { box-shadow: 0 0 0 6px rgba(217, 45, 32, .25); } }
+  @keyframes sesame-apparition { from { opacity: 0; transform: translateY(4px); } to { opacity: 1; transform: none; } }
+}
+
+@media print {
+  .sesame-lanceur, .sesame-panneau { display: none; }
+}

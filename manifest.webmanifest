@@ -1,0 +1,17 @@
+{
+  "name": "Le musée des réussites de l'Humanité",
+  "short_name": "Musée 2046",
+  "description": "40 ans de réussites de l'Humanité, de 2006 à 2046, avec Sésame, un guide qui répond même sans connexion.",
+  "lang": "fr",
+  "dir": "auto",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#0b6e4f",
+  "icons": [
+    { "src": "icones/icone-192.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "icones/icone-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any maskable" },
+    { "src": "icones/icone.svg", "sizes": "any", "type": "image/svg+xml" }
+  ]
+}

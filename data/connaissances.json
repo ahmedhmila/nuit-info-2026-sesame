@@ -1,0 +1,1745 @@
+{
+  "version": "2026-12-04-musee",
+  "description": "Base de connaissances de Sésame, guide du musée des réussites de l'Humanité (sujet national de la Nuit de l'Info 2026). Réussites de 2006 à 2026 : réelles et sourcées. Fiches « imagine »: true : souvenirs du futur (2027 à 2046), imaginés par l'équipe.",
+  "suggestions": {
+    "fr": [
+      "Quelles sont les salles du musée ?",
+      "Comment savoir si une réussite est réelle ?",
+      "La polio a-t-elle disparu en Afrique ?",
+      "Est-ce que ça marche sans Internet ?"
+    ],
+    "en": [
+      "Which rooms can I visit?",
+      "Is this true?",
+      "Has a black hole been photographed?",
+      "Does it work offline?"
+    ],
+    "ar": [
+      "ما هي قاعات المتحف؟",
+      "هل هذا حقيقي؟",
+      "هل اختفى شلل الأطفال؟",
+      "هل يعمل بدون إنترنت؟"
+    ]
+  },
+  "fiches": [
+    {
+      "id": "musee-presentation",
+      "categorie": {
+        "fr": "Visiter le musée",
+        "en": "Visiting the museum",
+        "ar": "زيارة المتحف"
+      },
+      "titre": {
+        "fr": "Qu'est-ce que le musée des réussites de l'Humanité ?",
+        "en": "What is the museum of humanity's achievements?",
+        "ar": "ما هو متحف إنجازات الإنسانية؟"
+      },
+      "questions": [
+        "c'est quoi ce musée",
+        "que trouve-t-on dans le musée",
+        "à quoi sert le musée",
+        "présentation du musée",
+        "musée des réussites",
+        "what is this museum",
+        "what is in the museum",
+        "ما هو هذا المتحف",
+        "ماذا يوجد في المتحف",
+        "متحف الإنجازات"
+      ],
+      "reponse": {
+        "fr": "Le musée raconte 40 ans de réussites de l'Humanité, de 2006 à 2046 : découvertes, inventions et aventures humaines. Les réussites de 2006 à 2026 sont réelles, chacune avec sa source. Celles de 2027 à 2046 sont des « souvenirs du futur » : elles sont imaginées et toujours signalées comme telles.",
+        "en": "The museum tells 40 years of humanity's achievements, from 2006 to 2046: discoveries, inventions and human adventures. Achievements from 2006 to 2026 are real, each with its source. Those from 2027 to 2046 are “memories of the future”: they are imagined and always labelled as such.",
+        "ar": "يروي المتحف أربعين سنة من إنجازات الإنسانية، من 2006 إلى 2046: اكتشافات واختراعات ومغامرات إنسانية. إنجازات 2006 إلى 2026 حقيقية، ولكل واحد منها مصدره. أما إنجازات 2027 إلى 2046 فهي «ذكريات من المستقبل»: مُتخيَّلة ويُشار إلى ذلك دائما."
+      },
+      "details": {
+        "fr": "Le musée a été imaginé pour la 20e édition de la Nuit de l'Info : transmettre, inspirer et donner envie de construire l'avenir."
+      },
+      "mots_cles": [
+        "musée",
+        "réussites",
+        "Humanité",
+        "2006",
+        "2046",
+        "museum"
+      ],
+      "source": {
+        "titre": "Sujet national de la Nuit de l'Info 2026 — le musée des réussites de l'Humanité",
+        "url": "https://www.nuitdelinfo.com/materiel_communication/2026/sujets/LaNuitDeLInfo2026-Sujet-1-Musee-2026.pdf"
+      },
+      "mise_a_jour": "2026-12-04"
+    },
+    {
+      "id": "salles",
+      "categorie": {
+        "fr": "Visiter le musée",
+        "en": "Visiting the museum",
+        "ar": "زيارة المتحف"
+      },
+      "titre": {
+        "fr": "Les salles du musée",
+        "en": "The museum's rooms",
+        "ar": "قاعات المتحف"
+      },
+      "questions": [
+        "quelles sont les salles",
+        "liste des salles",
+        "salles thématiques",
+        "plan du musée",
+        "que visiter",
+        "combien de salles",
+        "rooms",
+        "which rooms can I visit",
+        "ما هي قاعات المتحف",
+        "كم عدد القاعات",
+        "ماذا أزور"
+      ],
+      "reponse": {
+        "fr": "Le musée compte cinq salles : « Soigner » (santé), « Protéger la planète », « Comprendre l'Univers », « Relier les humains » (numérique) et « Souvenirs du futur » (2027 à 2046, imaginé). S'y ajoutent une collection insolite, « Hasards heureux », et une exposition éphémère, « 20 ans de Nuit de l'Info ».",
+        "en": "The museum has five rooms: “Healing” (health), “Protecting the planet”, “Understanding the Universe”, “Connecting people” (digital) and “Memories of the future” (2027 to 2046, imagined). There is also an unusual collection, “Happy accidents”, and a temporary exhibition, “20 years of Nuit de l'Info”.",
+        "ar": "يضم المتحف خمس قاعات: «العلاج» (الصحة)، «حماية الكوكب»، «فهم الكون»، «ربط البشر» (الرقمي)، و«ذكريات من المستقبل» (من 2027 إلى 2046، مُتخيَّلة). وتضاف إليها مجموعة طريفة بعنوان «مصادفات سعيدة» ومعرض مؤقت بعنوان «عشرون سنة من Nuit de l'Info»."
+      },
+      "mots_cles": [
+        "salles",
+        "plan",
+        "thèmes",
+        "santé",
+        "planète",
+        "Univers",
+        "numérique",
+        "futur"
+      ],
+      "source": {
+        "titre": "Guide du musée — Les salles",
+        "url": "guide.html#salles"
+      },
+      "mise_a_jour": "2026-12-04"
+    },
+    {
+      "id": "visites-guidees",
+      "categorie": {
+        "fr": "Visiter le musée",
+        "en": "Visiting the museum",
+        "ar": "زيارة المتحف"
+      },
+      "titre": {
+        "fr": "Les visites guidées",
+        "en": "Guided tours",
+        "ar": "الجولات الإرشادية"
+      },
+      "questions": [
+        "comment faire une visite guidée",
+        "visite guidée",
+        "parcours de visite",
+        "par où commencer",
+        "visite rapide",
+        "je n'ai pas beaucoup de temps",
+        "guided tour",
+        "how do I take a guided tour",
+        "I only have a few minutes",
+        "كيف أقوم بجولة إرشادية",
+        "جولة سريعة",
+        "ليس لدي وقت كثير"
+      ],
+      "reponse": {
+        "fr": "Trois visites guidées sont proposées. La visite express présente une réussite par salle, en cinq étapes. La visite complète parcourt toutes les réussites dans l'ordre des années. La visite des souvenirs du futur ne montre que les réussites imaginées de 2027 à 2046. À chaque étape, le bouton « Écouter » lit le texte à voix haute.",
+        "en": "Three guided tours are offered. The express tour shows one achievement per room, in five steps. The full tour goes through every achievement in order of year. The memories-of-the-future tour only shows the imagined achievements from 2027 to 2046. At each step, the “Listen” button reads the text aloud.",
+        "ar": "تُقترح ثلاث جولات إرشادية. الجولة السريعة تعرض إنجازا واحدا من كل قاعة، في خمس محطات. الجولة الكاملة تمر على كل الإنجازات حسب ترتيب السنوات. وجولة ذكريات المستقبل تعرض فقط الإنجازات المُتخيَّلة من 2027 إلى 2046. وفي كل محطة يقرأ زر «استمع» النص بصوت مسموع."
+      },
+      "details": {
+        "fr": "Lancez une visite avec les boutons « Visite express », « Visite complète » ou « Souvenirs du futur » en haut du musée, puis avancez avec « Suivant »."
+      },
+      "mots_cles": [
+        "visite",
+        "guidée",
+        "parcours",
+        "express",
+        "complète",
+        "étapes",
+        "tour"
+      ],
+      "source": {
+        "titre": "Guide du musée — Visites guidées",
+        "url": "guide.html#visites"
+      },
+      "mise_a_jour": "2026-12-04",
+      "actions": [
+        {
+          "titre": {
+            "fr": "Lancer la visite express",
+            "en": "Start the express tour",
+            "ar": "ابدأ الجولة السريعة"
+          },
+          "evenement": "musee:visite",
+          "detail": "express"
+        },
+        {
+          "titre": {
+            "fr": "Lancer la visite complète",
+            "en": "Start the full tour",
+            "ar": "ابدأ الجولة الكاملة"
+          },
+          "evenement": "musee:visite",
+          "detail": "complete"
+        },
+        {
+          "titre": {
+            "fr": "Visiter les souvenirs du futur",
+            "en": "Tour the memories of the future",
+            "ar": "جولة ذكريات المستقبل"
+          },
+          "evenement": "musee:visite",
+          "detail": "futur"
+        }
+      ]
+    },
+    {
+      "id": "reel-ou-imagine",
+      "categorie": {
+        "fr": "Visiter le musée",
+        "en": "Visiting the museum",
+        "ar": "زيارة المتحف"
+      },
+      "titre": {
+        "fr": "Comment savoir si une réussite est réelle ou imaginée ?",
+        "en": "How do I know if an achievement is real or imagined?",
+        "ar": "كيف أعرف هل الإنجاز حقيقي أم مُتخيَّل؟"
+      },
+      "questions": [
+        "est-ce que c'est vrai",
+        "réel ou imaginé",
+        "est-ce que ça s'est vraiment passé",
+        "c'est inventé",
+        "comment vérifier",
+        "puis-je faire confiance",
+        "is it real",
+        "is this true",
+        "real or made up",
+        "هل هذا حقيقي",
+        "حقيقي أم مُتخيَّل",
+        "هل حدث هذا فعلا",
+        "كيف أتحقق"
+      ],
+      "reponse": {
+        "fr": "Chaque réussite porte une étiquette. « Réel, sourcé » : elle a eu lieu entre 2006 et 2026, et un lien mène à une source officielle que vous pouvez vérifier. « Souvenir du futur, imaginé » : elle se situe entre 2027 et 2046 et n'a pas encore eu lieu. Sésame le rappelle dans chacune de ses réponses.",
+        "en": "Every achievement carries a label. “Real, sourced”: it happened between 2006 and 2026, and a link leads to an official source you can check. “Memory of the future, imagined”: it is set between 2027 and 2046 and has not happened yet. Sésame says so in each of its answers.",
+        "ar": "يحمل كل إنجاز ملصقا. «حقيقي وموثَّق»: حدث بين 2006 و2026، ويقود رابط إلى مصدر رسمي يمكنك التحقق منه. «ذكرى من المستقبل، مُتخيَّلة»: يقع بين 2027 و2046 ولم يحدث بعد. ويذكّر سمسم بذلك في كل إجابة."
+      },
+      "mots_cles": [
+        "réel",
+        "imaginé",
+        "vrai",
+        "faux",
+        "source",
+        "vérifier",
+        "confiance",
+        "fiction"
+      ],
+      "source": {
+        "titre": "Guide du musée — Réel ou imaginé",
+        "url": "guide.html#reel-ou-imagine"
+      },
+      "mise_a_jour": "2026-12-04"
+    },
+    {
+      "id": "expositions",
+      "categorie": {
+        "fr": "Visiter le musée",
+        "en": "Visiting the museum",
+        "ar": "زيارة المتحف"
+      },
+      "titre": {
+        "fr": "Expositions permanentes et éphémères",
+        "en": "Permanent and temporary exhibitions",
+        "ar": "المعارض الدائمة والمؤقتة"
+      },
+      "questions": [
+        "quelles expositions",
+        "exposition permanente",
+        "exposition éphémère",
+        "exposition temporaire",
+        "exposition du moment",
+        "nouveautés du musée",
+        "exhibitions",
+        "what exhibitions are on",
+        "ما هي المعارض",
+        "المعرض الدائم",
+        "المعرض المؤقت"
+      ],
+      "reponse": {
+        "fr": "Les cinq salles forment l'exposition permanente. L'exposition éphémère du moment s'appelle « 20 ans de Nuit de l'Info ». La collection insolite « Hasards heureux » rassemble des réussites nées d'un coup de chance ou d'un objet du quotidien.",
+        "en": "The five rooms form the permanent exhibition. The current temporary exhibition is called “20 years of Nuit de l'Info”. The unusual collection “Happy accidents” gathers achievements born from a stroke of luck or an everyday object.",
+        "ar": "تشكل القاعات الخمس المعرض الدائم. المعرض المؤقت الحالي عنوانه «عشرون سنة من Nuit de l'Info». أما المجموعة الطريفة «مصادفات سعيدة» فتجمع إنجازات وُلدت من ضربة حظ أو من غرض يومي بسيط."
+      },
+      "mots_cles": [
+        "exposition",
+        "permanente",
+        "éphémère",
+        "temporaire",
+        "collection",
+        "insolite"
+      ],
+      "source": {
+        "titre": "Guide du musée — Expositions",
+        "url": "guide.html#expositions"
+      },
+      "mise_a_jour": "2026-12-04"
+    },
+    {
+      "id": "musee-pour-tous",
+      "categorie": {
+        "fr": "Visiter le musée",
+        "en": "Visiting the museum",
+        "ar": "زيارة المتحف"
+      },
+      "titre": {
+        "fr": "Un musée ouvert à toutes et tous",
+        "en": "A museum open to everyone",
+        "ar": "متحف مفتوح للجميع"
+      },
+      "questions": [
+        "est-ce que le musée est accessible",
+        "accessibilité du musée",
+        "musée gratuit",
+        "combien coûte l'entrée",
+        "horaires d'ouverture",
+        "visiter sans internet",
+        "handicap",
+        "is the museum accessible",
+        "is it free",
+        "opening hours",
+        "هل المتحف مجاني",
+        "أوقات الفتح",
+        "هل المتحف متاح لذوي الإعاقة",
+        "كم ثمن الدخول"
+      ],
+      "reponse": {
+        "fr": "Le musée est gratuit et ouvert à toute heure. Il se visite sur un téléphone modeste comme sur un ordinateur, même sans connexion après une première ouverture. Les textes peuvent être écoutés, agrandis ou affichés en contraste élevé, et tout se parcourt au clavier ou avec un lecteur d'écran.",
+        "en": "The museum is free and open at any time. It can be visited on a modest phone or on a computer, even offline after a first visit. Texts can be listened to, enlarged or shown in high contrast, and everything works with a keyboard or a screen reader.",
+        "ar": "المتحف مجاني ومفتوح في كل وقت. يمكن زيارته بهاتف بسيط أو بحاسوب، حتى بدون اتصال بعد أول فتح. يمكن الاستماع إلى النصوص أو تكبيرها أو عرضها بتباين عالٍ، ويمكن تصفح كل شيء بلوحة المفاتيح أو بقارئ الشاشة."
+      },
+      "mots_cles": [
+        "accessible",
+        "gratuit",
+        "ouvert",
+        "horaires",
+        "tarif",
+        "handicap",
+        "inclusion",
+        "hors connexion"
+      ],
+      "source": {
+        "titre": "Guide du musée — Un musée pour tous",
+        "url": "guide.html#pour-tous"
+      },
+      "mise_a_jour": "2026-12-04"
+    },
+    {
+      "id": "pourquoi-2006-2046",
+      "categorie": {
+        "fr": "Visiter le musée",
+        "en": "Visiting the museum",
+        "ar": "زيارة المتحف"
+      },
+      "titre": {
+        "fr": "Pourquoi de 2006 à 2046 ?",
+        "en": "Why 2006 to 2046?",
+        "ar": "لماذا من 2006 إلى 2046؟"
+      },
+      "questions": [
+        "pourquoi 2006",
+        "pourquoi 2046",
+        "pourquoi ces dates",
+        "quelle période couvre le musée",
+        "voyage dans le futur",
+        "why these dates",
+        "لماذا هذه التواريخ",
+        "لماذا 2046",
+        "رحلة إلى المستقبل"
+      ],
+      "reponse": {
+        "fr": "La Nuit de l'Info fête sa 20e édition en 2026. Le musée regarde donc vingt ans en arrière, jusqu'en 2006, et vingt ans en avant, jusqu'en 2046, comme au retour d'un voyage dans le futur dont les souvenirs commencent à s'effacer.",
+        "en": "Nuit de l'Info celebrates its 20th edition in 2026. So the museum looks twenty years back, to 2006, and twenty years ahead, to 2046, as if returning from a trip to the future whose memories are starting to fade.",
+        "ar": "تحتفل Nuit de l'Info بدورتها العشرين سنة 2026. لذلك ينظر المتحف عشرين سنة إلى الوراء، حتى 2006، وعشرين سنة إلى الأمام، حتى 2046، كمن عاد من رحلة إلى المستقبل وبدأت ذكرياتها تتلاشى."
+      },
+      "mots_cles": [
+        "dates",
+        "période",
+        "2006",
+        "2046",
+        "vingt ans",
+        "voyage",
+        "futur"
+      ],
+      "source": {
+        "titre": "Sujet national de la Nuit de l'Info 2026 — le musée des réussites de l'Humanité",
+        "url": "https://www.nuitdelinfo.com/materiel_communication/2026/sujets/LaNuitDeLInfo2026-Sujet-1-Musee-2026.pdf"
+      },
+      "mise_a_jour": "2026-12-04"
+    },
+    {
+      "id": "polio-afrique-2020",
+      "categorie": {
+        "fr": "Salle « Soigner »",
+        "en": "Room “Healing”",
+        "ar": "قاعة «العلاج»"
+      },
+      "titre": {
+        "fr": "2020 : l'Afrique libérée du poliovirus sauvage",
+        "en": "2020: Africa free of wild poliovirus",
+        "ar": "2020: إفريقيا خالية من فيروس شلل الأطفال البري"
+      },
+      "questions": [
+        "poliomyélite en Afrique",
+        "la polio a-t-elle disparu",
+        "polio éradiquée",
+        "poliovirus sauvage",
+        "fin de la polio",
+        "polio",
+        "has polio disappeared in Africa",
+        "شلل الأطفال في إفريقيا",
+        "هل اختفى شلل الأطفال",
+        "القضاء على شلل الأطفال"
+      ],
+      "reponse": {
+        "fr": "Le 25 août 2020, la Région africaine de l'OMS a été certifiée exempte de poliovirus sauvage, après des années de vaccination de millions d'enfants. C'est une réussite réelle.",
+        "en": "On 25 August 2020, the WHO African Region was certified free of wild poliovirus, after years of vaccinating millions of children. This is a real achievement.",
+        "ar": "في 25 أغسطس 2020، أُعلن خلو الإقليم الإفريقي لمنظمة الصحة العالمية من فيروس شلل الأطفال البري، بعد سنوات من تلقيح ملايين الأطفال. هذا إنجاز حقيقي."
+      },
+      "details": {
+        "fr": "La certification concerne les 47 pays de la Région africaine de l'OMS. La vaccination continue, car d'autres formes du virus circulent encore."
+      },
+      "mots_cles": [
+        "polio",
+        "poliomyélite",
+        "Afrique",
+        "vaccination",
+        "OMS",
+        "éradication",
+        "2020"
+      ],
+      "source": {
+        "titre": "OMS Afrique — L'Afrique éradique le poliovirus sauvage",
+        "url": "https://www.afro.who.int/fr/news/lafrique-eradique-le-poliovirus-sauvage"
+      },
+      "mise_a_jour": "2026-12-04"
+    },
+    {
+      "id": "vaccin-paludisme-2021",
+      "categorie": {
+        "fr": "Salle « Soigner »",
+        "en": "Room “Healing”",
+        "ar": "قاعة «العلاج»"
+      },
+      "titre": {
+        "fr": "2021 : le premier vaccin contre le paludisme recommandé",
+        "en": "2021: first malaria vaccine recommended",
+        "ar": "2021: التوصية بأول لقاح ضد الملاريا"
+      },
+      "questions": [
+        "vaccin contre le paludisme",
+        "vaccin malaria",
+        "existe-t-il un vaccin contre le palu",
+        "paludisme enfants",
+        "RTS,S",
+        "malaria vaccine",
+        "is there a malaria vaccine",
+        "لقاح الملاريا",
+        "هل يوجد لقاح ضد الملاريا",
+        "الملاريا عند الأطفال"
+      ],
+      "reponse": {
+        "fr": "Le 6 octobre 2021, l'OMS a recommandé pour la première fois un vaccin contre le paludisme, le RTS,S, pour les enfants des régions où la maladie est très présente, notamment en Afrique subsaharienne. C'est une réussite réelle.",
+        "en": "On 6 October 2021, WHO recommended a malaria vaccine for the first time, RTS,S, for children in regions where the disease is widespread, notably in sub-Saharan Africa. This is a real achievement.",
+        "ar": "في 6 أكتوبر 2021، أوصت منظمة الصحة العالمية لأول مرة بلقاح ضد الملاريا، هو لقاح RTS,S، للأطفال في المناطق التي ينتشر فيها المرض بكثرة، خاصة في إفريقيا جنوب الصحراء. هذا إنجاز حقيقي."
+      },
+      "mots_cles": [
+        "paludisme",
+        "malaria",
+        "palu",
+        "vaccin",
+        "enfants",
+        "OMS",
+        "2021"
+      ],
+      "source": {
+        "titre": "OMS — L'OMS recommande un vaccin antipaludique novateur destiné aux enfants",
+        "url": "https://www.who.int/fr/news/item/06-10-2021-who-recommends-groundbreaking-malaria-vaccine-for-children-at-risk"
+      },
+      "mise_a_jour": "2026-12-04"
+    },
+    {
+      "id": "vaccins-arn-2020",
+      "categorie": {
+        "fr": "Salle « Soigner »",
+        "en": "Room “Healing”",
+        "ar": "قاعة «العلاج»"
+      },
+      "titre": {
+        "fr": "2020 : les vaccins à ARN messager",
+        "en": "2020: messenger RNA vaccines",
+        "ar": "2020: لقاحات الحمض النووي الريبي المرسال"
+      },
+      "questions": [
+        "vaccin ARN messager",
+        "vaccin covid",
+        "comment marche un vaccin ARN",
+        "ARNm",
+        "prix Nobel de médecine 2023",
+        "mRNA vaccine",
+        "who won the Nobel prize for vaccines",
+        "لقاح كوفيد",
+        "لقاح الحمض النووي الريبي",
+        "من فاز بجائزة نوبل للطب"
+      ],
+      "reponse": {
+        "fr": "Les premiers vaccins à ARN messager ont été utilisés à grande échelle fin 2020, contre la Covid-19. Le prix Nobel de médecine 2023 a récompensé Katalin Karikó et Drew Weissman pour les découvertes qui les ont rendus possibles. C'est une réussite réelle.",
+        "en": "The first messenger RNA vaccines were used on a large scale at the end of 2020, against Covid-19. The 2023 Nobel Prize in Medicine went to Katalin Karikó and Drew Weissman for the discoveries that made them possible. This is a real achievement.",
+        "ar": "استُعملت أولى لقاحات الحمض النووي الريبي المرسال (mRNA) على نطاق واسع في نهاية 2020 ضد كوفيد-19. ومُنحت جائزة نوبل للطب لسنة 2023 لكاتالين كاريكو ودرو وايزمان عن الاكتشافات التي جعلتها ممكنة. هذا إنجاز حقيقي."
+      },
+      "mots_cles": [
+        "ARN",
+        "ARN messager",
+        "ARNm",
+        "vaccin",
+        "Covid",
+        "Nobel",
+        "Karikó",
+        "Weissman"
+      ],
+      "source": {
+        "titre": "Prix Nobel — Communiqué de presse, physiologie ou médecine 2023 (en anglais)",
+        "url": "https://www.nobelprize.org/prizes/medicine/2023/press-release/"
+      },
+      "mise_a_jour": "2026-12-04"
+    },
+    {
+      "id": "peste-bovine-2011",
+      "categorie": {
+        "fr": "Salle « Soigner »",
+        "en": "Room “Healing”",
+        "ar": "قاعة «العلاج»"
+      },
+      "titre": {
+        "fr": "2011 : la peste bovine éradiquée",
+        "en": "2011: rinderpest eradicated",
+        "ar": "2011: القضاء على الطاعون البقري"
+      },
+      "questions": [
+        "peste bovine",
+        "maladie des vaches éradiquée",
+        "maladie animale disparue",
+        "quelle maladie a été éradiquée",
+        "rinderpest",
+        "which animal disease was eradicated",
+        "الطاعون البقري",
+        "مرض الأبقار",
+        "أي مرض تم القضاء عليه"
+      ],
+      "reponse": {
+        "fr": "En 2011, la peste bovine, une maladie mortelle des bovins, a été déclarée éradiquée dans le monde entier. C'est la deuxième maladie éradiquée de l'histoire, après la variole chez l'humain. C'est une réussite réelle.",
+        "en": "In 2011, rinderpest, a deadly cattle disease, was declared eradicated worldwide. It is the second disease ever eradicated, after smallpox in humans. This is a real achievement.",
+        "ar": "في سنة 2011، أُعلن القضاء في العالم كله على الطاعون البقري، وهو مرض قاتل يصيب الأبقار. وهو ثاني مرض يُقضى عليه في التاريخ بعد الجدري عند الإنسان. هذا إنجاز حقيقي."
+      },
+      "mots_cles": [
+        "peste bovine",
+        "bovins",
+        "vaches",
+        "éradication",
+        "élevage",
+        "variole",
+        "2011"
+      ],
+      "source": {
+        "titre": "OMSA (Organisation mondiale de la santé animale) — La peste bovine",
+        "url": "https://www.woah.org/fr/maladie/peste-bovine/"
+      },
+      "mise_a_jour": "2026-12-04"
+    },
+    {
+      "id": "accord-paris-2015",
+      "categorie": {
+        "fr": "Salle « Protéger la planète »",
+        "en": "Room “Protecting the planet”",
+        "ar": "قاعة «حماية الكوكب»"
+      },
+      "titre": {
+        "fr": "2015 : l'Accord de Paris sur le climat",
+        "en": "2015: the Paris Agreement on climate",
+        "ar": "2015: اتفاق باريس حول المناخ"
+      },
+      "questions": [
+        "accord de Paris",
+        "COP21",
+        "accord sur le climat",
+        "limiter le réchauffement",
+        "1,5 degré",
+        "Paris agreement",
+        "climate agreement",
+        "اتفاق باريس",
+        "اتفاق المناخ",
+        "الاحتباس الحراري"
+      ],
+      "reponse": {
+        "fr": "Le 12 décembre 2015, à la COP21, 196 Parties ont adopté l'Accord de Paris. Son objectif : contenir le réchauffement bien en dessous de 2 °C et poursuivre les efforts pour le limiter à 1,5 °C. C'est une réussite réelle.",
+        "en": "On 12 December 2015, at COP21, 196 Parties adopted the Paris Agreement. Its goal: hold warming well below 2 °C and pursue efforts to limit it to 1.5 °C. This is a real achievement.",
+        "ar": "في 12 ديسمبر 2015، خلال مؤتمر COP21، اعتمد 196 طرفا اتفاق باريس. هدفه: إبقاء الاحترار دون درجتين مئويتين بكثير، ومواصلة الجهود لحصره في 1.5 درجة. هذا إنجاز حقيقي."
+      },
+      "details": {
+        "fr": "L'accord est entré en vigueur le 4 novembre 2016."
+      },
+      "mots_cles": [
+        "climat",
+        "Accord de Paris",
+        "COP21",
+        "réchauffement",
+        "2015",
+        "Nations Unies"
+      ],
+      "source": {
+        "titre": "Nations Unies — L'Accord de Paris",
+        "url": "https://www.un.org/fr/climatechange/paris-agreement"
+      },
+      "mise_a_jour": "2026-12-04"
+    },
+    {
+      "id": "couche-ozone-2023",
+      "categorie": {
+        "fr": "Salle « Protéger la planète »",
+        "en": "Room “Protecting the planet”",
+        "ar": "قاعة «حماية الكوكب»"
+      },
+      "titre": {
+        "fr": "2023 : la couche d'ozone en voie de guérison",
+        "en": "2023: the ozone layer on the mend",
+        "ar": "2023: طبقة الأوزون في طريق التعافي"
+      },
+      "questions": [
+        "couche d'ozone",
+        "trou dans la couche d'ozone",
+        "l'ozone se répare-t-il",
+        "protocole de Montréal",
+        "ozone layer",
+        "is the ozone hole closing",
+        "طبقة الأوزون",
+        "ثقب الأوزون",
+        "هل تتعافى طبقة الأوزون"
+      ],
+      "reponse": {
+        "fr": "En janvier 2023, un groupe d'experts soutenu par l'ONU a confirmé que la couche d'ozone se reconstitue, grâce à l'abandon des gaz qui la détruisaient. Elle devrait retrouver son niveau de 1980 vers 2040 sur la plus grande partie du globe. C'est une réussite réelle.",
+        "en": "In January 2023, a UN-backed expert panel confirmed that the ozone layer is recovering, thanks to the phase-out of the gases that were destroying it. It should return to its 1980 level around 2040 over most of the globe. This is a real achievement.",
+        "ar": "في يناير 2023، أكد فريق خبراء تدعمه الأمم المتحدة أن طبقة الأوزون تتعافى بفضل التخلي عن الغازات التي كانت تدمرها. ويُنتظر أن تعود إلى مستوى سنة 1980 نحو سنة 2040 فوق معظم أنحاء الأرض. هذا إنجاز حقيقي."
+      },
+      "details": {
+        "fr": "Le retour au niveau de 1980 est attendu vers 2045 au-dessus de l'Arctique et vers 2066 au-dessus de l'Antarctique."
+      },
+      "mots_cles": [
+        "ozone",
+        "couche d'ozone",
+        "Montréal",
+        "protocole",
+        "atmosphère",
+        "2023"
+      ],
+      "source": {
+        "titre": "Organisation météorologique mondiale — Ozone layer recovery is on track (en anglais)",
+        "url": "https://wmo.int/news/media-centre/ozone-layer-recovery-track-helping-avoid-global-warming-05degc"
+      },
+      "mise_a_jour": "2026-12-04"
+    },
+    {
+      "id": "grande-muraille-verte-2007",
+      "categorie": {
+        "fr": "Salle « Protéger la planète »",
+        "en": "Room “Protecting the planet”",
+        "ar": "قاعة «حماية الكوكب»"
+      },
+      "titre": {
+        "fr": "2007 : la Grande Muraille Verte est lancée",
+        "en": "2007: the Great Green Wall is launched",
+        "ar": "2007: انطلاق السور الأخضر العظيم"
+      },
+      "questions": [
+        "grande muraille verte",
+        "arbres au Sahel",
+        "lutte contre la désertification",
+        "reverdir le Sahel",
+        "great green wall",
+        "trees in the Sahel",
+        "السور الأخضر العظيم",
+        "مكافحة التصحر",
+        "أشجار الساحل"
+      ],
+      "reponse": {
+        "fr": "Lancée en 2007 par l'Union africaine, la Grande Muraille Verte veut restaurer 100 millions d'hectares de terres dégradées d'ici 2030, sur 8 000 kilomètres à travers le Sahel. C'est une réussite réelle, encore en cours.",
+        "en": "Launched in 2007 by the African Union, the Great Green Wall aims to restore 100 million hectares of degraded land by 2030, across 8,000 kilometres of the Sahel. This is a real achievement, still under way.",
+        "ar": "أطلق الاتحاد الإفريقي سنة 2007 مبادرة السور الأخضر العظيم، وهدفها استصلاح 100 مليون هكتار من الأراضي المتدهورة في أفق 2030، على امتداد 8000 كيلومتر عبر منطقة الساحل. هذا إنجاز حقيقي ما زال متواصلا."
+      },
+      "mots_cles": [
+        "Grande Muraille Verte",
+        "Sahel",
+        "désertification",
+        "arbres",
+        "Union africaine",
+        "terres",
+        "2007"
+      ],
+      "source": {
+        "titre": "Convention des Nations Unies sur la lutte contre la désertification — Great Green Wall Initiative (en anglais)",
+        "url": "https://www.unccd.int/our-work/ggwi"
+      },
+      "mise_a_jour": "2026-12-04"
+    },
+    {
+      "id": "boson-higgs-2012",
+      "categorie": {
+        "fr": "Salle « Comprendre l'Univers »",
+        "en": "Room “Understanding the Universe”",
+        "ar": "قاعة «فهم الكون»"
+      },
+      "titre": {
+        "fr": "2012 : la découverte du boson de Higgs",
+        "en": "2012: discovery of the Higgs boson",
+        "ar": "2012: اكتشاف بوزون هيغز"
+      },
+      "questions": [
+        "boson de Higgs",
+        "particule de Dieu",
+        "découverte du CERN",
+        "LHC",
+        "d'où vient la masse",
+        "Higgs boson",
+        "what is the Higgs boson",
+        "بوزون هيغز",
+        "اكتشاف سيرن",
+        "من أين تأتي الكتلة"
+      ],
+      "reponse": {
+        "fr": "Le 4 juillet 2012, les expériences ATLAS et CMS du CERN ont annoncé la découverte d'une nouvelle particule, le boson de Higgs, cherchée depuis près de cinquante ans. Elle explique comment les particules acquièrent leur masse. C'est une réussite réelle.",
+        "en": "On 4 July 2012, the ATLAS and CMS experiments at CERN announced the discovery of a new particle, the Higgs boson, sought for nearly fifty years. It explains how particles acquire their mass. This is a real achievement.",
+        "ar": "في 4 يوليو 2012، أعلنت تجربتا ATLAS وCMS في المنظمة الأوروبية للأبحاث النووية (CERN) اكتشاف جسيم جديد هو بوزون هيغز، بعد بحث دام قرابة خمسين سنة. وهو يفسر كيف تكتسب الجسيمات كتلتها. هذا إنجاز حقيقي."
+      },
+      "details": {
+        "fr": "Le prix Nobel de physique 2013 a récompensé François Englert et Peter Higgs, qui avaient prédit cette particule."
+      },
+      "mots_cles": [
+        "Higgs",
+        "boson",
+        "CERN",
+        "LHC",
+        "particule",
+        "masse",
+        "physique",
+        "2012"
+      ],
+      "source": {
+        "titre": "CERN — Le boson de Higgs",
+        "url": "https://home.cern/fr/science/physics/higgs-boson"
+      },
+      "mise_a_jour": "2026-12-04"
+    },
+    {
+      "id": "ondes-gravitationnelles-2015",
+      "categorie": {
+        "fr": "Salle « Comprendre l'Univers »",
+        "en": "Room “Understanding the Universe”",
+        "ar": "قاعة «فهم الكون»"
+      },
+      "titre": {
+        "fr": "2015 : les premières ondes gravitationnelles détectées",
+        "en": "2015: first gravitational waves detected",
+        "ar": "2015: رصد أولى موجات الجاذبية"
+      },
+      "questions": [
+        "ondes gravitationnelles",
+        "LIGO",
+        "vibrations de l'espace-temps",
+        "fusion de trous noirs",
+        "Einstein avait raison",
+        "gravitational waves",
+        "موجات الجاذبية",
+        "اندماج ثقبين أسودين",
+        "هل كان أينشتاين على حق"
+      ],
+      "reponse": {
+        "fr": "Le 14 septembre 2015, les détecteurs LIGO ont capté pour la première fois des ondes gravitationnelles : des vibrations de l'espace-temps produites par la fusion de deux trous noirs. Einstein les avait prédites cent ans plus tôt. C'est une réussite réelle.",
+        "en": "On 14 September 2015, the LIGO detectors captured gravitational waves for the first time: ripples in space-time produced by the merger of two black holes. Einstein had predicted them a hundred years earlier. This is a real achievement.",
+        "ar": "في 14 سبتمبر 2015، التقط مرصد LIGO لأول مرة موجات الجاذبية: اهتزازات في الزمكان نتجت عن اندماج ثقبين أسودين. وكان أينشتاين قد تنبأ بها قبل مئة سنة. هذا إنجاز حقيقي."
+      },
+      "details": {
+        "fr": "La découverte a été annoncée le 11 février 2016."
+      },
+      "mots_cles": [
+        "ondes gravitationnelles",
+        "LIGO",
+        "trous noirs",
+        "Einstein",
+        "espace-temps",
+        "2015"
+      ],
+      "source": {
+        "titre": "LIGO — Gravitational Waves Detected 100 Years After Einstein's Prediction (en anglais)",
+        "url": "https://www.ligo.caltech.edu/news/ligo20160211"
+      },
+      "mise_a_jour": "2026-12-04"
+    },
+    {
+      "id": "trou-noir-2019",
+      "categorie": {
+        "fr": "Salle « Comprendre l'Univers »",
+        "en": "Room “Understanding the Universe”",
+        "ar": "قاعة «فهم الكون»"
+      },
+      "titre": {
+        "fr": "2019 : la première image d'un trou noir",
+        "en": "2019: the first image of a black hole",
+        "ar": "2019: أول صورة لثقب أسود"
+      },
+      "questions": [
+        "image d'un trou noir",
+        "photo du trou noir",
+        "à quoi ressemble un trou noir",
+        "M87",
+        "Event Horizon Telescope",
+        "black hole picture",
+        "has a black hole been photographed",
+        "صورة ثقب أسود",
+        "كيف يبدو الثقب الأسود",
+        "أول صورة لثقب أسود"
+      ],
+      "reponse": {
+        "fr": "Le 10 avril 2019, les astronomes ont dévoilé la toute première image d'un trou noir, au centre de la galaxie M87. Elle a été obtenue en reliant des radiotélescopes répartis sur toute la Terre : l'Event Horizon Telescope. C'est une réussite réelle.",
+        "en": "On 10 April 2019, astronomers unveiled the very first image of a black hole, at the centre of the galaxy M87. It was obtained by linking radio telescopes spread across the Earth: the Event Horizon Telescope. This is a real achievement.",
+        "ar": "في 10 أبريل 2019، كشف علماء الفلك عن أول صورة على الإطلاق لثقب أسود، في مركز المجرة M87. وقد حُصل عليها بربط مقاريب راديوية موزعة على الأرض كلها: مقراب أفق الحدث. هذا إنجاز حقيقي."
+      },
+      "mots_cles": [
+        "trou noir",
+        "image",
+        "photo",
+        "M87",
+        "télescope",
+        "astronomie",
+        "2019"
+      ],
+      "source": {
+        "titre": "ESO — Les astronomes capturent la toute première image d'un trou noir",
+        "url": "https://www.eso.org/public/france/news/eso1907/"
+      },
+      "mise_a_jour": "2026-12-04"
+    },
+    {
+      "id": "philae-2014",
+      "categorie": {
+        "fr": "Salle « Comprendre l'Univers »",
+        "en": "Room “Understanding the Universe”",
+        "ar": "قاعة «فهم الكون»"
+      },
+      "titre": {
+        "fr": "2014 : Philae se pose sur une comète",
+        "en": "2014: Philae lands on a comet",
+        "ar": "2014: فيلة يهبط على مذنّب"
+      },
+      "questions": [
+        "Philae",
+        "Rosetta",
+        "atterrir sur une comète",
+        "sonde sur une comète",
+        "comète Tchouri",
+        "comet landing",
+        "which robot landed on a comet",
+        "الهبوط على مذنب",
+        "المسبار روزيتا",
+        "الروبوت فيلة"
+      ],
+      "reponse": {
+        "fr": "Le 12 novembre 2014, le petit robot Philae, largué par la sonde européenne Rosetta, s'est posé sur la comète 67P/Tchourioumov-Guérassimenko. C'était la première fois qu'un engin se posait sur une comète. C'est une réussite réelle.",
+        "en": "On 12 November 2014, the small robot Philae, released by the European probe Rosetta, landed on comet 67P/Churyumov–Gerasimenko. It was the first time a craft had landed on a comet. This is a real achievement.",
+        "ar": "في 12 نوفمبر 2014، هبط الروبوت الصغير «فيلة»، الذي أطلقه المسبار الأوروبي «روزيتا»، على المذنّب 67P/تشوريوموف-غيراسيمنكو. وكانت تلك أول مرة تهبط فيها مركبة على مذنّب. هذا إنجاز حقيقي."
+      },
+      "mots_cles": [
+        "Philae",
+        "Rosetta",
+        "comète",
+        "sonde",
+        "espace",
+        "ESA",
+        "2014"
+      ],
+      "source": {
+        "titre": "CNES — Rosetta / Philae",
+        "url": "https://cnes.fr/projets/rosetta"
+      },
+      "mise_a_jour": "2026-12-04"
+    },
+    {
+      "id": "james-webb-2022",
+      "categorie": {
+        "fr": "Salle « Comprendre l'Univers »",
+        "en": "Room “Understanding the Universe”",
+        "ar": "قاعة «فهم الكون»"
+      },
+      "titre": {
+        "fr": "2022 : les premières images du télescope James Webb",
+        "en": "2022: first images from the James Webb telescope",
+        "ar": "2022: أولى صور تلسكوب جيمس ويب"
+      },
+      "questions": [
+        "télescope James Webb",
+        "JWST",
+        "images de l'univers lointain",
+        "plus grand télescope spatial",
+        "premières galaxies",
+        "James Webb telescope",
+        "تلسكوب جيمس ويب",
+        "صور الكون البعيد",
+        "أكبر تلسكوب فضائي"
+      ],
+      "reponse": {
+        "fr": "Lancé le 25 décembre 2021, le télescope spatial James Webb a livré ses premières images en couleurs le 12 juillet 2022. Il observe en infrarouge les galaxies les plus lointaines et l'atmosphère de planètes autour d'autres étoiles. C'est une réussite réelle.",
+        "en": "Launched on 25 December 2021, the James Webb Space Telescope delivered its first colour images on 12 July 2022. It observes in infrared the most distant galaxies and the atmospheres of planets around other stars. This is a real achievement.",
+        "ar": "أُطلق تلسكوب جيمس ويب الفضائي في 25 ديسمبر 2021، وقدّم أولى صوره الملونة في 12 يوليو 2022. وهو يرصد بالأشعة تحت الحمراء أبعد المجرات وأغلفة كواكب تدور حول نجوم أخرى. هذا إنجاز حقيقي."
+      },
+      "mots_cles": [
+        "James Webb",
+        "JWST",
+        "télescope",
+        "infrarouge",
+        "galaxies",
+        "espace",
+        "2022"
+      ],
+      "source": {
+        "titre": "NASA — James Webb Space Telescope (en anglais)",
+        "url": "https://science.nasa.gov/mission/webb/"
+      },
+      "mise_a_jour": "2026-12-04"
+    },
+    {
+      "id": "argent-mobile-2007",
+      "categorie": {
+        "fr": "Salle « Relier les humains »",
+        "en": "Room “Connecting people”",
+        "ar": "قاعة «ربط البشر»"
+      },
+      "titre": {
+        "fr": "2007 : l'argent mobile naît au Kenya",
+        "en": "2007: mobile money is born in Kenya",
+        "ar": "2007: ولادة الأموال عبر الهاتف في كينيا"
+      },
+      "questions": [
+        "argent mobile",
+        "M-Pesa",
+        "payer avec son téléphone",
+        "envoyer de l'argent par téléphone",
+        "banque sans agence",
+        "mobile money",
+        "can you send money with a phone",
+        "الدفع بالهاتف",
+        "إرسال المال بالهاتف",
+        "الأموال عبر الهاتف المحمول"
+      ],
+      "reponse": {
+        "fr": "En 2007, le service M-Pesa est lancé au Kenya : il permet d'envoyer, de recevoir et de garder de l'argent avec un simple téléphone, sans compte en banque. L'idée s'est ensuite répandue dans de nombreux pays. C'est une réussite réelle.",
+        "en": "In 2007, the M-Pesa service was launched in Kenya: it lets people send, receive and keep money with a simple phone, without a bank account. The idea then spread to many countries. This is a real achievement.",
+        "ar": "في سنة 2007، انطلقت خدمة M-Pesa في كينيا: تتيح إرسال المال واستقباله وحفظه بهاتف بسيط، دون حساب بنكي. ثم انتشرت الفكرة في بلدان كثيرة. هذا إنجاز حقيقي."
+      },
+      "mots_cles": [
+        "argent mobile",
+        "M-Pesa",
+        "Kenya",
+        "paiement",
+        "téléphone",
+        "banque",
+        "inclusion",
+        "2007"
+      ],
+      "source": {
+        "titre": "Wikipédia — M-Pesa",
+        "url": "https://fr.wikipedia.org/wiki/M-Pesa"
+      },
+      "mise_a_jour": "2026-12-04"
+    },
+    {
+      "id": "internet-moitie-2018",
+      "categorie": {
+        "fr": "Salle « Relier les humains »",
+        "en": "Room “Connecting people”",
+        "ar": "قاعة «ربط البشر»"
+      },
+      "titre": {
+        "fr": "2018 : la moitié de l'Humanité connectée à Internet",
+        "en": "2018: half of humanity online",
+        "ar": "2018: نصف البشرية متصل بالإنترنت"
+      },
+      "questions": [
+        "combien de personnes ont internet",
+        "moitié du monde connectée",
+        "accès à internet dans le monde",
+        "fracture numérique",
+        "internet users",
+        "how many people have internet",
+        "كم عدد مستعملي الإنترنت",
+        "نصف العالم متصل",
+        "الفجوة الرقمية"
+      ],
+      "reponse": {
+        "fr": "Fin 2018, plus de la moitié de la population mondiale utilisait Internet : 51,2 %, soit 3,9 milliards de personnes, selon l'Union internationale des télécommunications. C'est une réussite réelle, mais l'autre moitié restait à connecter.",
+        "en": "At the end of 2018, more than half of the world's population was using the Internet: 51.2%, or 3.9 billion people, according to the International Telecommunication Union. This is a real achievement, but the other half remained to be connected.",
+        "ar": "في نهاية 2018، كان أكثر من نصف سكان العالم يستعملون الإنترنت: 51.2 بالمئة، أي 3.9 مليار شخص، حسب الاتحاد الدولي للاتصالات. هذا إنجاز حقيقي، لكن النصف الآخر كان ما يزال دون اتصال."
+      },
+      "mots_cles": [
+        "Internet",
+        "connectés",
+        "moitié",
+        "population",
+        "fracture numérique",
+        "UIT",
+        "2018"
+      ],
+      "source": {
+        "titre": "Union internationale des télécommunications — communiqué de presse du 7 décembre 2018 (en anglais)",
+        "url": "https://www.itu.int/en/mediacentre/Pages/2018-PR40.aspx"
+      },
+      "mise_a_jour": "2026-12-04"
+    },
+    {
+      "id": "graphene-2010",
+      "categorie": {
+        "fr": "Collections insolites et expositions éphémères",
+        "en": "Unusual collections and temporary exhibitions",
+        "ar": "مجموعات طريفة ومعارض مؤقتة"
+      },
+      "titre": {
+        "fr": "Hasards heureux : le graphène et le ruban adhésif (2010)",
+        "en": "Happy accidents: graphene and sticky tape (2010)",
+        "ar": "مصادفات سعيدة: الغرافين والشريط اللاصق (2010)"
+      },
+      "questions": [
+        "graphène",
+        "ruban adhésif",
+        "découverte par hasard",
+        "collection insolite",
+        "hasards heureux",
+        "invention insolite",
+        "graphene",
+        "discovered by accident",
+        "الغرافين",
+        "الشريط اللاصق",
+        "اكتشاف بالمصادفة"
+      ],
+      "reponse": {
+        "fr": "Le prix Nobel de physique 2010 a récompensé Andre Geim et Konstantin Novoselov pour leurs travaux sur le graphène, une feuille de carbone épaisse d'un seul atome. Ils l'avaient isolée en décollant des couches de graphite avec du simple ruban adhésif. C'est une réussite réelle.",
+        "en": "The 2010 Nobel Prize in Physics went to Andre Geim and Konstantin Novoselov for their work on graphene, a sheet of carbon one atom thick. They had isolated it by peeling layers off graphite with ordinary sticky tape. This is a real achievement.",
+        "ar": "مُنحت جائزة نوبل للفيزياء لسنة 2010 لأندريه غايم وقسطنطين نوفوسيلوف عن أعمالهما حول الغرافين، وهو صفيحة من الكربون سُمكها ذرة واحدة. وقد عزلاه بنزع طبقات من الغرافيت بشريط لاصق عادي. هذا إنجاز حقيقي."
+      },
+      "mots_cles": [
+        "graphène",
+        "ruban adhésif",
+        "scotch",
+        "carbone",
+        "Nobel",
+        "hasard",
+        "insolite",
+        "2010"
+      ],
+      "source": {
+        "titre": "Prix Nobel — Communiqué de presse, physique 2010 (en anglais)",
+        "url": "https://www.nobelprize.org/prizes/physics/2010/press-release/"
+      },
+      "mise_a_jour": "2026-12-04"
+    },
+    {
+      "id": "nuit-info-20-ans",
+      "categorie": {
+        "fr": "Collections insolites et expositions éphémères",
+        "en": "Unusual collections and temporary exhibitions",
+        "ar": "مجموعات طريفة ومعارض مؤقتة"
+      },
+      "titre": {
+        "fr": "Exposition éphémère : 20 ans de Nuit de l'Info",
+        "en": "Temporary exhibition: 20 years of Nuit de l'Info",
+        "ar": "معرض مؤقت: عشرون سنة من Nuit de l'Info"
+      },
+      "questions": [
+        "Nuit de l'Info",
+        "20e édition",
+        "vingt ans de Nuit de l'Info",
+        "exposition éphémère",
+        "c'est quoi la Nuit de l'Info",
+        "what is Nuit de l'Info",
+        "ما هي ليلة المعلوميات",
+        "الدورة العشرون",
+        "المعرض المؤقت"
+      ],
+      "reponse": {
+        "fr": "La Nuit de l'Info réunit chaque année des milliers d'étudiantes et d'étudiants qui développent une application web en une nuit, du coucher au lever du soleil. L'édition 2026 est la vingtième : vingt ans de défis, de créativité, de partage et de convivialité. C'est une réussite réelle.",
+        "en": "Every year, Nuit de l'Info brings together thousands of students who build a web application in one night, from sunset to sunrise. The 2026 edition is the twentieth: twenty years of challenges, creativity, sharing and good spirits. This is a real achievement.",
+        "ar": "تجمع Nuit de l'Info كل سنة آلاف الطالبات والطلبة الذين يطورون تطبيق ويب في ليلة واحدة، من غروب الشمس إلى شروقها. ودورة 2026 هي العشرون: عشرون سنة من التحديات والإبداع والتشارك وروح الود. هذا إنجاز حقيقي."
+      },
+      "mots_cles": [
+        "Nuit de l'Info",
+        "étudiants",
+        "20e édition",
+        "défis",
+        "une nuit",
+        "éphémère"
+      ],
+      "source": {
+        "titre": "La Nuit de l'Info — site officiel",
+        "url": "https://www.nuitdelinfo.com/"
+      },
+      "mise_a_jour": "2026-12-04"
+    },
+    {
+      "id": "futur-ia-frugale-2029",
+      "categorie": {
+        "fr": "Salle « Souvenirs du futur » (imaginé)",
+        "en": "Room “Memories of the future” (imagined)",
+        "ar": "قاعة «ذكريات من المستقبل» (مُتخيَّلة)"
+      },
+      "titre": {
+        "fr": "2029 : un assistant dans chaque poche, même sans réseau",
+        "en": "2029: an assistant in every pocket, even offline",
+        "ar": "2029: مساعد في كل جيب، حتى بدون شبكة"
+      },
+      "questions": [
+        "intelligence artificielle du futur",
+        "IA en 2029",
+        "assistant sans internet pour tous",
+        "IA frugale",
+        "hassaniya",
+        "IA dans les langues locales",
+        "AI in the future",
+        "الذكاء الاصطناعي في المستقبل",
+        "مساعد بدون إنترنت",
+        "الحسانية"
+      ],
+      "reponse": {
+        "fr": "Souvenir du futur, imaginé : en 2029, des assistants frugaux tournent sur les téléphones les plus modestes, sans connexion, et répondent dans les langues locales, dont le hassaniya. Cette réussite n'a pas encore eu lieu.",
+        "en": "Memory of the future, imagined: in 2029, frugal assistants run on the most modest phones, offline, and answer in local languages, including Hassaniya. This achievement has not happened yet.",
+        "ar": "ذكرى من المستقبل، مُتخيَّلة: في سنة 2029، تعمل مساعدات مقتصدة على أبسط الهواتف، بدون اتصال، وتجيب باللغات المحلية ومنها الحسانية. هذا الإنجاز لم يحدث بعد."
+      },
+      "mots_cles": [
+        "IA",
+        "frugale",
+        "assistant",
+        "hors connexion",
+        "langues locales",
+        "hassaniya",
+        "2029",
+        "futur"
+      ],
+      "imagine": true,
+      "source": {
+        "titre": "Guide du musée — Souvenirs du futur (réussite imaginée par l'équipe)",
+        "url": "guide.html#souvenirs-du-futur"
+      },
+      "mise_a_jour": "2026-12-04"
+    },
+    {
+      "id": "futur-muraille-verte-2034",
+      "categorie": {
+        "fr": "Salle « Souvenirs du futur » (imaginé)",
+        "en": "Room “Memories of the future” (imagined)",
+        "ar": "قاعة «ذكريات من المستقبل» (مُتخيَّلة)"
+      },
+      "titre": {
+        "fr": "2034 : la Grande Muraille Verte traverse tout le Sahel",
+        "en": "2034: the Great Green Wall spans the whole Sahel",
+        "ar": "2034: السور الأخضر العظيم يعبر الساحل كله"
+      },
+      "questions": [
+        "muraille verte terminée",
+        "le Sahel reverdi",
+        "fin de la grande muraille verte",
+        "Sahel en 2034",
+        "اكتمال السور الأخضر",
+        "الساحل الأخضر"
+      ],
+      "reponse": {
+        "fr": "Souvenir du futur, imaginé : en 2034, la Grande Muraille Verte forme une bande continue de terres restaurées sur 8 000 kilomètres. Cette réussite n'a pas encore eu lieu ; le projet réel, lancé en 2007, est toujours en cours.",
+        "en": "Memory of the future, imagined: in 2034, the Great Green Wall forms a continuous band of restored land across 8,000 kilometres. This achievement has not happened yet; the real project, launched in 2007, is still under way.",
+        "ar": "ذكرى من المستقبل، مُتخيَّلة: في سنة 2034، يشكل السور الأخضر العظيم شريطا متصلا من الأراضي المستصلحة على امتداد 8000 كيلومتر. هذا الإنجاز لم يحدث بعد؛ والمشروع الحقيقي الذي انطلق سنة 2007 ما زال متواصلا."
+      },
+      "mots_cles": [
+        "Grande Muraille Verte",
+        "Sahel",
+        "reverdi",
+        "achevée",
+        "2034",
+        "futur"
+      ],
+      "imagine": true,
+      "source": {
+        "titre": "Guide du musée — Souvenirs du futur (réussite imaginée par l'équipe)",
+        "url": "guide.html#souvenirs-du-futur"
+      },
+      "mise_a_jour": "2026-12-04"
+    },
+    {
+      "id": "futur-paludisme-2038",
+      "categorie": {
+        "fr": "Salle « Souvenirs du futur » (imaginé)",
+        "en": "Room “Memories of the future” (imagined)",
+        "ar": "قاعة «ذكريات من المستقبل» (مُتخيَّلة)"
+      },
+      "titre": {
+        "fr": "2038 : une année entière sans paludisme",
+        "en": "2038: a whole year without malaria",
+        "ar": "2038: سنة كاملة بدون ملاريا"
+      },
+      "questions": [
+        "fin du paludisme",
+        "paludisme éradiqué",
+        "plus de palu",
+        "le paludisme va-t-il disparaître",
+        "will malaria disappear",
+        "نهاية الملاريا",
+        "هل ستختفي الملاريا"
+      ],
+      "reponse": {
+        "fr": "Souvenir du futur, imaginé : en 2038, aucun cas de paludisme n'est enregistré pendant une année entière. Cette réussite n'a pas encore eu lieu ; en 2026 le paludisme tue toujours, et le premier vaccin n'est recommandé que depuis 2021.",
+        "en": "Memory of the future, imagined: in 2038, no case of malaria is recorded for a whole year. This achievement has not happened yet; in 2026 malaria still kills, and the first vaccine has only been recommended since 2021.",
+        "ar": "ذكرى من المستقبل، مُتخيَّلة: في سنة 2038، لا تُسجَّل أي إصابة بالملاريا طوال سنة كاملة. هذا الإنجاز لم يحدث بعد؛ ففي 2026 ما زالت الملاريا تقتل، وأول لقاح لم يُوصَ به إلا منذ 2021."
+      },
+      "mots_cles": [
+        "paludisme",
+        "malaria",
+        "éradiqué",
+        "sans paludisme",
+        "2038",
+        "futur"
+      ],
+      "imagine": true,
+      "source": {
+        "titre": "Guide du musée — Souvenirs du futur (réussite imaginée par l'équipe)",
+        "url": "guide.html#souvenirs-du-futur"
+      },
+      "mise_a_jour": "2026-12-04"
+    },
+    {
+      "id": "futur-ozone-2040",
+      "categorie": {
+        "fr": "Salle « Souvenirs du futur » (imaginé)",
+        "en": "Room “Memories of the future” (imagined)",
+        "ar": "قاعة «ذكريات من المستقبل» (مُتخيَّلة)"
+      },
+      "titre": {
+        "fr": "2040 : la couche d'ozone retrouvée",
+        "en": "2040: the ozone layer restored",
+        "ar": "2040: طبقة الأوزون تستعيد عافيتها"
+      },
+      "questions": [
+        "ozone en 2040",
+        "couche d'ozone réparée",
+        "fin du trou d'ozone",
+        "ozone guérie",
+        "الأوزون سنة 2040",
+        "نهاية ثقب الأوزون"
+      ],
+      "reponse": {
+        "fr": "Souvenir du futur, imaginé : en 2040, la couche d'ozone a retrouvé son niveau de 1980 sur la plus grande partie du globe. Cette réussite n'a pas encore eu lieu, mais elle correspond à ce que prévoient les experts si les engagements sont tenus.",
+        "en": "Memory of the future, imagined: in 2040, the ozone layer is back to its 1980 level over most of the globe. This achievement has not happened yet, but it matches what experts expect if commitments are kept.",
+        "ar": "ذكرى من المستقبل، مُتخيَّلة: في سنة 2040، تعود طبقة الأوزون إلى مستوى سنة 1980 فوق معظم أنحاء الأرض. هذا الإنجاز لم يحدث بعد، لكنه يوافق ما يتوقعه الخبراء إذا احتُرمت الالتزامات."
+      },
+      "mots_cles": [
+        "ozone",
+        "couche d'ozone",
+        "retrouvée",
+        "1980",
+        "2040",
+        "futur"
+      ],
+      "imagine": true,
+      "source": {
+        "titre": "Guide du musée — Souvenirs du futur (réussite imaginée par l'équipe)",
+        "url": "guide.html#souvenirs-du-futur"
+      },
+      "mise_a_jour": "2026-12-04"
+    },
+    {
+      "id": "futur-nuit-info-2046",
+      "categorie": {
+        "fr": "Salle « Souvenirs du futur » (imaginé)",
+        "en": "Room “Memories of the future” (imagined)",
+        "ar": "قاعة «ذكريات من المستقبل» (مُتخيَّلة)"
+      },
+      "titre": {
+        "fr": "2046 : la 40e Nuit de l'Info",
+        "en": "2046: the 40th Nuit de l'Info",
+        "ar": "2046: الدورة الأربعون من Nuit de l'Info"
+      },
+      "questions": [
+        "Nuit de l'Info en 2046",
+        "40e édition",
+        "le futur de la Nuit de l'Info",
+        "dans vingt ans",
+        "الدورة الأربعون",
+        "بعد عشرين سنة"
+      ],
+      "reponse": {
+        "fr": "Souvenir du futur, imaginé : en 2046, la Nuit de l'Info fête sa 40e édition, et le musée des réussites de l'Humanité ouvre une nouvelle aile. Cette réussite n'a pas encore eu lieu : à vous de l'écrire.",
+        "en": "Memory of the future, imagined: in 2046, Nuit de l'Info celebrates its 40th edition, and the museum of humanity's achievements opens a new wing. This achievement has not happened yet: it is yours to write.",
+        "ar": "ذكرى من المستقبل، مُتخيَّلة: في سنة 2046، تحتفل Nuit de l'Info بدورتها الأربعين، ويفتح متحف إنجازات الإنسانية جناحا جديدا. هذا الإنجاز لم يحدث بعد: أنتم من سيكتبه."
+      },
+      "mots_cles": [
+        "Nuit de l'Info",
+        "40e édition",
+        "2046",
+        "futur",
+        "avenir"
+      ],
+      "imagine": true,
+      "source": {
+        "titre": "Guide du musée — Souvenirs du futur (réussite imaginée par l'équipe)",
+        "url": "guide.html#souvenirs-du-futur"
+      },
+      "mise_a_jour": "2026-12-04"
+    },
+    {
+      "id": "sesame-presentation",
+      "categorie": {
+        "fr": "Utiliser Sésame",
+        "en": "Using Sésame",
+        "ar": "استعمال سمسم"
+      },
+      "titre": {
+        "fr": "Qu'est-ce que Sésame ?",
+        "en": "What is Sésame?",
+        "ar": "ما هو سمسم؟"
+      },
+      "questions": [
+        "c'est quoi Sésame",
+        "à quoi sert l'assistant",
+        "qui es-tu",
+        "que peux-tu faire",
+        "présente-toi",
+        "what can you do",
+        "comment fonctionne l'assistant",
+        "who are you",
+        "من أنت",
+        "ما هو سمسم",
+        "ماذا تستطيع أن تفعل",
+        "qui est le guide du musée"
+      ],
+      "reponse": {
+        "fr": "Sésame est le guide du musée. Il répond à vos questions à partir des fiches du musée, directement sur votre téléphone, même sans connexion. Il indique toujours sa source et précise si une réussite est réelle ou imaginée.",
+        "en": "Sésame is the museum's guide. It answers your questions from the museum's cards, right on your phone, even offline. It always gives its source and says whether an achievement is real or imagined.",
+        "ar": "سمسم هو مرشد المتحف. يجيب عن أسئلتك انطلاقا من بطاقات المتحف، مباشرة على هاتفك، حتى بدون اتصال. يذكر دائما مصدره ويوضح هل الإنجاز حقيقي أم مُتخيَّل."
+      },
+      "mots_cles": [
+        "assistant",
+        "Sésame",
+        "chatbot"
+      ],
+      "source": {
+        "titre": "Guide d'utilisation de Sésame",
+        "url": "guide.html#sesame"
+      },
+      "mise_a_jour": "2026-12-03"
+    },
+    {
+      "id": "hors-connexion",
+      "categorie": {
+        "fr": "Utiliser Sésame",
+        "en": "Using Sésame",
+        "ar": "استعمال سمسم"
+      },
+      "titre": {
+        "fr": "Utiliser l'assistant sans connexion",
+        "en": "Using the assistant offline",
+        "ar": "استعمال المرشد بدون اتصال"
+      },
+      "questions": [
+        "est-ce que ça marche sans internet",
+        "mode hors ligne",
+        "je n'ai pas de réseau",
+        "pas de connexion",
+        "sans wifi",
+        "hors connexion",
+        "does it work offline",
+        "هل يعمل بدون إنترنت",
+        "بدون اتصال",
+        "ليس لدي شبكة",
+        "بدون واي فاي"
+      ],
+      "reponse": {
+        "fr": "Oui. Après une première ouverture avec connexion, le musée et toutes ses fiches sont enregistrés sur votre appareil. Ensuite, Sésame répond sans Internet. La dictée vocale et l'IA locale, facultatives, passent par un ordinateur du réseau Wi-Fi local, toujours sans Internet.",
+        "en": "Yes. After a first visit with a connection, the museum and all its cards are saved on your device. After that, Sésame answers without the Internet. Voice dictation and the local AI are optional and go through a computer on the local Wi-Fi network, still without the Internet.",
+        "ar": "نعم. بعد أول فتح مع وجود اتصال، يُحفظ المتحف وكل بطاقاته على جهازك. بعد ذلك يجيب سمسم بدون إنترنت. أما الإملاء الصوتي والذكاء الاصطناعي المحلي فاختياريان، ويمران عبر حاسوب على شبكة الواي فاي المحلية، ودائما بدون إنترنت."
+      },
+      "details": {
+        "fr": "Le point de couleur en haut de l'assistant indique l'état : vert = en ligne, orange = hors connexion. Quand la connexion revient, les fiches sont revérifiées au plus toutes les 10 minutes, pour économiser vos données."
+      },
+      "mots_cles": [
+        "hors ligne",
+        "hors connexion",
+        "internet",
+        "réseau",
+        "offline",
+        "wifi"
+      ],
+      "source": {
+        "titre": "Guide d'utilisation de Sésame — Hors connexion",
+        "url": "guide.html#hors-connexion"
+      },
+      "mise_a_jour": "2026-12-03"
+    },
+    {
+      "id": "installer",
+      "categorie": {
+        "fr": "Utiliser Sésame",
+        "en": "Using Sésame",
+        "ar": "استعمال سمسم"
+      },
+      "titre": {
+        "fr": "Installer l'application sur mon téléphone",
+        "en": "Install the app on my phone",
+        "ar": "تثبيت التطبيق على هاتفي"
+      },
+      "questions": [
+        "comment installer l'application",
+        "ajouter à l'écran d'accueil",
+        "télécharger l'appli",
+        "installer sur android",
+        "installer sur iphone",
+        "install the app",
+        "كيف أثبت التطبيق",
+        "إضافة إلى الشاشة الرئيسية",
+        "تحميل التطبيق"
+      ],
+      "reponse": {
+        "fr": "Ouvrez l'application dans le navigateur, puis choisissez « Installer l'application » ou « Ajouter à l'écran d'accueil » dans le menu (⋮ dans Chrome sur Android, bouton Partager dans Safari sur iPhone). Elle s'ouvre ensuite comme une application normale, même sans connexion.",
+        "en": "Open the museum in your browser, then choose “Install app” or “Add to Home screen” in the menu (⋮ in Chrome on Android, the Share button in Safari on iPhone). It then opens like a normal app, even offline.",
+        "ar": "افتح المتحف في المتصفح، ثم اختر «تثبيت التطبيق» أو «إضافة إلى الشاشة الرئيسية» من القائمة (⋮ في كروم على أندرويد، وزر المشاركة في سفاري على آيفون). بعدها يُفتح كتطبيق عادي، حتى بدون اتصال."
+      },
+      "details": {
+        "fr": "Aucune boutique d'applications n'est nécessaire, et l'installation est très légère."
+      },
+      "mots_cles": [
+        "installer",
+        "installation",
+        "écran d'accueil",
+        "télécharger",
+        "pwa",
+        "install"
+      ],
+      "source": {
+        "titre": "Guide d'utilisation de Sésame — Installer",
+        "url": "guide.html#installer"
+      },
+      "mise_a_jour": "2026-12-03"
+    },
+    {
+      "id": "donnees-personnelles",
+      "categorie": {
+        "fr": "Utiliser Sésame",
+        "en": "Using Sésame",
+        "ar": "استعمال سمسم"
+      },
+      "titre": {
+        "fr": "Que devient ce que j'écris ?",
+        "en": "What happens to what I type?",
+        "ar": "ماذا يحدث لما أكتبه؟"
+      },
+      "questions": [
+        "mes données sont-elles enregistrées",
+        "confidentialité",
+        "vie privée",
+        "est-ce que vous gardez mes questions",
+        "qui voit mes messages",
+        "données personnelles",
+        "is my data private",
+        "هل تُحفظ بياناتي",
+        "الخصوصية",
+        "من يرى رسائلي",
+        "البيانات الشخصية"
+      ],
+      "reponse": {
+        "fr": "Vos questions restent sur votre appareil : rien n'est envoyé ni enregistré. Si vous écrivez un numéro de téléphone, une adresse e-mail ou un IBAN, Sésame le masque automatiquement avant de chercher la réponse.",
+        "en": "Your questions stay on your device: nothing is sent or stored. If you type a phone number, an e-mail address or an IBAN, Sésame hides it automatically before looking for the answer.",
+        "ar": "تبقى أسئلتك على جهازك: لا يُرسَل شيء ولا يُسجَّل. وإذا كتبت رقم هاتف أو عنوان بريد إلكتروني أو رقم حساب بنكي دولي (IBAN)، يحجبه سمسم تلقائيا قبل البحث عن الإجابة."
+      },
+      "details": {
+        "fr": "Si l'IA locale facultative est activée, seuls la question masquée et les extraits de fiches sont envoyés à l'ordinateur du réseau local qui l'héberge, jamais sur Internet. Le bouton « Effacer la conversation » vide l'écran à tout moment."
+      },
+      "mots_cles": [
+        "données personnelles",
+        "confidentialité",
+        "vie privée",
+        "enregistrement",
+        "RGPD",
+        "privacy",
+        "data"
+      ],
+      "source": {
+        "titre": "Guide d'utilisation de Sésame — Données personnelles",
+        "url": "guide.html#donnees"
+      },
+      "mise_a_jour": "2026-12-03"
+    },
+    {
+      "id": "pas-de-reponse",
+      "categorie": {
+        "fr": "Utiliser Sésame",
+        "en": "Using Sésame",
+        "ar": "استعمال سمسم"
+      },
+      "titre": {
+        "fr": "Que faire si Sésame ne sait pas répondre ?",
+        "en": "What if Sésame can't answer?",
+        "ar": "ماذا أفعل إذا لم يعرف سمسم الإجابة؟"
+      },
+      "questions": [
+        "tu ne comprends pas",
+        "la réponse est fausse",
+        "pas de réponse",
+        "je ne trouve pas",
+        "parler à quelqu'un",
+        "contacter une personne",
+        "talk to a person",
+        "الإجابة خاطئة",
+        "لا أجد الإجابة",
+        "أريد التحدث إلى شخص"
+      ],
+      "reponse": {
+        "fr": "Quand il n'est pas sûr, Sésame le dit et vous propose les fiches les plus proches au lieu d'inventer. Reformulez avec d'autres mots, ou adressez-vous à une personne : le contact utile est indiqué sous chaque réponse incertaine.",
+        "en": "When it is not sure, Sésame says so and offers the closest cards instead of making something up. Try other words, or ask a person: the useful contact is shown under every uncertain answer.",
+        "ar": "حين لا يكون سمسم متأكدا يقول ذلك، ويقترح أقرب البطاقات بدل أن يختلق إجابة. أعد صياغة سؤالك بكلمات أخرى، أو اسأل شخصا: جهة الاتصال المفيدة مذكورة تحت كل إجابة غير مؤكدة."
+      },
+      "mots_cles": [
+        "erreur",
+        "incertain",
+        "humain",
+        "contact",
+        "personne"
+      ],
+      "source": {
+        "titre": "Guide d'utilisation de Sésame — Réponses incertaines",
+        "url": "guide.html#incertitude"
+      },
+      "mise_a_jour": "2026-12-03"
+    },
+    {
+      "id": "langues",
+      "categorie": {
+        "fr": "Utiliser Sésame",
+        "en": "Using Sésame",
+        "ar": "استعمال سمسم"
+      },
+      "titre": {
+        "fr": "Changer de langue",
+        "en": "Change the language",
+        "ar": "تغيير اللغة"
+      },
+      "questions": [
+        "parler en anglais",
+        "changer la langue",
+        "en anglais",
+        "langue de l'assistant",
+        "change language",
+        "english",
+        "speak arabic",
+        "arabic",
+        "تغيير اللغة",
+        "بالعربية",
+        "اللغة العربية",
+        "en arabe",
+        "parler arabe"
+      ],
+      "reponse": {
+        "fr": "Choisissez Français, English ou العربية en haut du musée ou du guide. Les fiches du musée existent dans les trois langues, et vous pouvez poser vos questions dans chacune d'elles.",
+        "en": "Choose Français, English or العربية at the top of the museum or of the guide. The museum's cards exist in all three languages, and you can ask your questions in any of them.",
+        "ar": "اختر Français أو English أو العربية في أعلى المتحف أو أعلى المرشد. بطاقات المتحف متوفرة باللغات الثلاث، ويمكنك طرح أسئلتك بأي واحدة منها."
+      },
+      "mots_cles": [
+        "langue",
+        "anglais",
+        "français",
+        "traduction",
+        "language",
+        "english"
+      ],
+      "source": {
+        "titre": "Guide d'utilisation de Sésame — Langues",
+        "url": "guide.html#langues"
+      },
+      "mise_a_jour": "2026-12-03"
+    },
+    {
+      "id": "lecture-vocale",
+      "categorie": {
+        "fr": "Utiliser Sésame",
+        "en": "Using Sésame",
+        "ar": "استعمال سمسم"
+      },
+      "titre": {
+        "fr": "Écouter les réponses à voix haute",
+        "en": "Listen to answers",
+        "ar": "الاستماع إلى الإجابات بصوت مسموع"
+      },
+      "questions": [
+        "lire à voix haute",
+        "je ne sais pas lire",
+        "écouter la réponse",
+        "audio",
+        "dicter ma question",
+        "parler au lieu d'écrire",
+        "read aloud",
+        "القراءة بصوت مسموع",
+        "لا أستطيع القراءة",
+        "الاستماع إلى الإجابة",
+        "أريد أن أتكلم بدل الكتابة"
+      ],
+      "reponse": {
+        "fr": "Appuyez sur « Écouter » sous une réponse pour l'entendre. Pour poser votre question à la voix, appuyez sur le micro, parlez, puis appuyez à nouveau : la question est transcrite sur le réseau local, sans Internet (ou par le navigateur s'il est en ligne).",
+        "en": "Press “Listen” under an answer to hear it. To ask by voice, press the microphone, speak, then press again: the question is transcribed on the local network, without the Internet (or by the browser when it is online).",
+        "ar": "اضغط «استمع» تحت الإجابة لسماعها. ولطرح سؤالك بالصوت، اضغط الميكروفون وتكلم ثم اضغط من جديد: يُحوَّل السؤال إلى نص على الشبكة المحلية بدون إنترنت (أو عبر المتصفح إن كان متصلا)."
+      },
+      "details": {
+        "fr": "La lecture utilise les voix déjà installées sur le téléphone : elle fonctionne hors connexion si une voix française est présente."
+      },
+      "mots_cles": [
+        "voix",
+        "audio",
+        "écouter",
+        "lecture",
+        "micro",
+        "dictée",
+        "voice"
+      ],
+      "source": {
+        "titre": "Guide d'utilisation de Sésame — Voix",
+        "url": "guide.html#voix"
+      },
+      "mise_a_jour": "2026-12-03"
+    },
+    {
+      "id": "lisibilite",
+      "categorie": {
+        "fr": "Utiliser Sésame",
+        "en": "Using Sésame",
+        "ar": "استعمال سمسم"
+      },
+      "titre": {
+        "fr": "Agrandir le texte et améliorer la lisibilité",
+        "en": "Bigger text and contrast",
+        "ar": "تكبير النص وتحسين الوضوح"
+      },
+      "questions": [
+        "le texte est trop petit",
+        "agrandir",
+        "je vois mal",
+        "contraste",
+        "malvoyant",
+        "bigger text",
+        "النص صغير جدا",
+        "تكبير الخط",
+        "لا أرى جيدا",
+        "التباين"
+      ],
+      "reponse": {
+        "fr": "Utilisez les boutons A− et A+ en haut du musée ou du guide pour changer la taille du texte, et le bouton « Contraste » pour un affichage noir et blanc très lisible. Tout fonctionne aussi au clavier, et les lecteurs d'écran sont pris en charge.",
+        "en": "Use the A− and A+ buttons at the top of the museum or of the guide to change the text size, and the “Contrast” button for a very readable black-and-white display. Everything also works with a keyboard, and screen readers are supported.",
+        "ar": "استعمل الزرين A− وA+ في أعلى المتحف أو أعلى المرشد لتغيير حجم النص، وزر «التباين» لعرض واضح بالأبيض والأسود. كل شيء يعمل أيضا بلوحة المفاتيح، وقارئات الشاشة مدعومة."
+      },
+      "mots_cles": [
+        "accessibilité",
+        "taille",
+        "texte",
+        "contraste",
+        "lecteur d'écran",
+        "malvoyant"
+      ],
+      "source": {
+        "titre": "Guide d'utilisation de Sésame — Lisibilité",
+        "url": "guide.html#lisibilite"
+      },
+      "mise_a_jour": "2026-12-03"
+    },
+    {
+      "id": "ia-locale",
+      "categorie": {
+        "fr": "Utiliser Sésame",
+        "en": "Using Sésame",
+        "ar": "استعمال سمسم"
+      },
+      "titre": {
+        "fr": "Qu'est-ce que l'IA locale ?",
+        "en": "What is the local AI?",
+        "ar": "ما هو الذكاء الاصطناعي المحلي؟"
+      },
+      "questions": [
+        "intelligence artificielle",
+        "reformuler",
+        "modèle de langage",
+        "chatgpt",
+        "artificial intelligence",
+        "الذكاء الاصطناعي",
+        "ما هو الذكاء الاصطناعي المحلي",
+        "نموذج لغوي"
+      ],
+      "reponse": {
+        "fr": "C'est une option : un petit modèle de langage installé sur un ordinateur du réseau local (par exemple Granite 4.0 H Micro). Quand Sésame hésite entre plusieurs fiches, il choisit celle qui répond et vous l'explique. Il peut aussi expliquer une réponse plus simplement. Sans lui, Sésame répond quand même, directement avec les fiches.",
+        "en": "It is optional: a small language model installed on a computer of the local network (for example Granite 4.0 H Micro). When Sésame hesitates between several cards, it picks the one that answers and explains it to you. It can also explain an answer more simply. Without it, Sésame still answers, straight from the cards.",
+        "ar": "هو خيار إضافي: نموذج لغوي صغير مثبت على حاسوب في الشبكة المحلية (مثل Granite 4.0 H Micro). حين يتردد سمسم بين عدة بطاقات، يختار النموذج البطاقة التي تجيب ويشرحها لك. ويمكنه أيضا تبسيط الإجابة. وبدونه يجيب سمسم كذلك، مباشرة من البطاقات."
+      },
+      "details": {
+        "fr": "Le modèle n'utilise que les extraits de fiches fournis et doit répondre « Je ne sais pas » sinon. Sa réponse s'affiche au fur et à mesure, elle est toujours signalée, et il indique la fiche utilisée."
+      },
+      "mots_cles": [
+        "IA",
+        "intelligence artificielle",
+        "modèle",
+        "LLM",
+        "Granite",
+        "llama.cpp",
+        "AI"
+      ],
+      "source": {
+        "titre": "Guide d'utilisation de Sésame — IA locale",
+        "url": "guide.html#ia-locale"
+      },
+      "mise_a_jour": "2026-12-03"
+    },
+    {
+      "id": "mise-a-jour",
+      "categorie": {
+        "fr": "Utiliser Sésame",
+        "en": "Using Sésame",
+        "ar": "استعمال سمسم"
+      },
+      "titre": {
+        "fr": "Comment les fiches sont-elles mises à jour ?",
+        "en": "How are the cards updated?",
+        "ar": "كيف تُحدَّث البطاقات؟"
+      },
+      "questions": [
+        "les informations sont-elles à jour",
+        "mise à jour",
+        "nouvelles fiches",
+        "date de mise à jour",
+        "up to date",
+        "هل المعلومات محدَّثة",
+        "تاريخ التحديث",
+        "بطاقات جديدة"
+      ],
+      "reponse": {
+        "fr": "Quand une connexion est disponible, Sésame vérifie discrètement s'il existe une nouvelle version des fiches, au maximum toutes les 10 minutes. La date de mise à jour est affichée sous chaque réponse.",
+        "en": "When a connection is available, Sésame quietly checks whether a new version of the cards exists, at most every 10 minutes. The update date is shown under each answer.",
+        "ar": "حين يتوفر اتصال، يتحقق سمسم بهدوء من وجود نسخة جديدة من البطاقات، مرة كل عشر دقائق على الأكثر. ويظهر تاريخ التحديث تحت كل إجابة."
+      },
+      "mots_cles": [
+        "mise à jour",
+        "actualisation",
+        "version",
+        "date",
+        "update"
+      ],
+      "source": {
+        "titre": "Guide d'utilisation de Sésame — Mises à jour",
+        "url": "guide.html#mises-a-jour"
+      },
+      "mise_a_jour": "2026-12-03"
+    }
+  ]
+}

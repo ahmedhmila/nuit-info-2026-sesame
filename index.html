@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="fr" dir="ltr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Le musée des réussites de l'Humanité — 2006 à 2046</title>
+  <meta name="description" content="Un musée ouvert à toutes et tous : 40 ans de réussites de l'Humanité, visites guidées, et Sésame, un guide qui répond même sans connexion.">
+  <meta name="theme-color" content="#0b6e4f">
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="icon" href="icones/icone.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="icones/icone-192.png">
+  <link rel="stylesheet" href="app.css">
+</head>
+<body>
+  <a class="evitement" href="#contenu" data-i18n="evitement">Aller au contenu</a>
+  <header class="entete">
+    <div class="reglages" role="toolbar" aria-label="Réglages d'affichage" data-i18n-aria="reglages">
+      <label class="invisible" for="choix-langue" data-i18n="langue">Langue</label>
+      <select id="choix-langue" class="reglage">
+        <option value="fr" lang="fr">Français</option>
+        <option value="en" lang="en">English</option>
+        <option value="ar" lang="ar">العربية</option>
+      </select>
+      <button class="reglage" type="button" id="texte-moins" aria-label="Réduire le texte" data-i18n-aria="moins">A−</button>
+      <button class="reglage" type="button" id="texte-plus" aria-label="Agrandir le texte" data-i18n-aria="plus">A+</button>
+      <button class="reglage" type="button" id="contraste" aria-pressed="false" data-i18n="contraste">Contraste</button>
+    </div>
+    <h1 data-i18n="titre">Le musée des réussites de l'Humanité</h1>
+    <p class="chapeau" data-i18n="sousTitre">De 2006 à 2046 : quarante ans de découvertes, d'inventions et d'aventures humaines.</p>
+    <span class="etat-page" id="etat-page" role="status">En ligne</span>
+  </header>
+
+  <main id="contenu" tabindex="-1">
+    <section class="accueil" aria-labelledby="titre-visites">
+      <h2 id="titre-visites" data-i18n="visites">Visites guidées</h2>
+      <p data-i18n="intro">Choisissez une visite, ou parcourez librement les salles. Chaque étape peut s'écouter.</p>
+      <div class="boutons">
+        <button class="bouton plein" type="button" data-visite="express" data-i18n="visiteExpress">Visite express (5 étapes)</button>
+        <button class="bouton" type="button" data-visite="complete" data-i18n="visiteComplete">Visite complète</button>
+        <button class="bouton" type="button" data-visite="futur" data-i18n="visiteFutur">Souvenirs du futur</button>
+        <button class="bouton" type="button" onclick="Sesame.ouvrir()" data-i18n="demander">Demander au guide Sésame</button>
+        <button class="bouton" type="button" id="installer" hidden data-i18n="installer">Installer le musée</button>
+      </div>
+      <ul class="legende">
+        <li><span class="etiquette reel" data-i18n="reel">Réel, sourcé</span> <span data-i18n="legendeReel">elle a eu lieu entre 2006 et 2026, avec un lien à vérifier.</span></li>
+        <li><span class="etiquette imagine" data-i18n="imagine">Souvenir du futur, imaginé</span> <span data-i18n="legendeImagine">elle se situe entre 2027 et 2046 et n'a pas encore eu lieu.</span></li>
+      </ul>
+      <p class="note" id="suivi" role="status"></p>
+      <p class="note pret" id="pret-hors-ligne" role="status" hidden data-i18n="pret">Musée enregistré sur cet appareil : la visite continue sans connexion.</p>
+    </section>
+
+    <div class="visite" id="visite" role="region" aria-label="Visite guidée en cours" data-i18n-aria="visiteEnCours" hidden>
+      <p class="visite-etape" id="visite-etape" aria-live="polite"></p>
+      <div class="boutons">
+        <button class="bouton" type="button" id="visite-precedent" data-i18n="precedent">Précédent</button>
+        <button class="bouton plein" type="button" id="visite-suivant">Suivant</button>
+        <button class="bouton" type="button" id="visite-ecouter" data-i18n="ecouter">Écouter</button>
+        <button class="bouton" type="button" id="visite-fin" data-i18n="terminer">Terminer la visite</button>
+      </div>
+    </div>
+
+    <div id="salles">
+      <p class="note" data-i18n="chargement">Chargement des salles…</p>
+    </div>
+    <noscript><p>Ce musée a besoin de JavaScript pour afficher ses salles. Le <a href="guide.html">guide du musée</a> reste lisible sans.</p></noscript>
+
+    <section class="aide" aria-labelledby="titre-aide">
+      <h2 id="titre-aide" data-i18n="aideTitre">Une question ? Le guide répond, même sans réseau</h2>
+      <p data-i18n="aideTexte">Sésame, le guide du musée, répond à partir des fiches du musée, directement sur votre appareil. Il cite toujours sa source, précise si une réussite est réelle ou imaginée, et dit quand il n'est pas sûr.</p>
+      <div class="boutons">
+        <button class="bouton" type="button" data-question="0"></button>
+        <button class="bouton" type="button" data-question="1"></button>
+        <button class="bouton" type="button" data-question="2"></button>
+        <button class="bouton" type="button" data-question="3"></button>
+      </div>
+      <p class="note"><span data-i18n="aideNote">Pour vérifier : ouvrez le musée une fois avec une connexion, coupez le réseau, rechargez la page. Les salles s'affichent et Sésame répond toujours.</span>
+        <a href="guide.html" data-i18n="lienGuide">Guide du musée</a></p>
+    </section>
+  </main>
+
+  <footer class="pied">
+    <p data-i18n="pied">Nuit de l'Info 2026, 20e édition · sujet national « Le musée des réussites de l'Humanité » · défi « IA frugale et inclusive » de la FST-UN</p>
+  </footer>
+
+  <script>
+    // Réglages du guide Sésame (tous facultatifs).
+    window.SESAME_CONFIG = {
+      langue: 'fr',
+      // IA et dictée locales : trouvées toutes seules quand la page est lancée par demarrer.py (voir README).
+      revalidationMinutes: 10,
+      contact: {
+        fr: 'l’accueil du musée ou une personne de l’équipe de médiation',
+        en: 'the museum front desk or a member of the visitor team',
+        ar: 'مكتب الاستقبال في المتحف أو أحد أعضاء فريق الوساطة'
+      },
+      // Le guide montre une réussite à sa place dans le musée.
+      lienApplication: function (fiche, langue) {
+        if (!window.Musee || !window.Musee.contient(fiche.id)) return null;
+        return {
+          texte: { fr: 'Voir dans le musée', en: 'Show in the museum', ar: 'اعرضها في المتحف' }[langue],
+          action: function () { window.Musee.montrer(fiche.id); }
+        };
+      }
+    };
+  </script>
+  <script src="app.js" defer></script>
+  <script src="assistant/sesame.js" defer></script>
+</body>
+</html>

@@ -1,0 +1,21 @@
+{
+  "description": "Questions de visiteurs pour évaluer l'IA locale de bout en bout avec tests/comparer_modeles.py : la recherche propose ses 3 fiches, puis l'IA répond. « fiches » : les fiches dont la réponse est acceptable ; liste vide : le musée n'a pas la réponse, l'IA doit s'abstenir.",
+  "questions": [
+    { "question": "est-ce qu'on a déjà photographié un trou noir", "fiches": ["trou-noir-2019"] },
+    { "question": "y a-t-il encore la polio en Afrique", "fiches": ["polio-afrique-2020"] },
+    { "question": "c'est gratuit pour entrer", "fiches": ["musee-pour-tous"] },
+    { "question": "je n'ai que dix minutes pour visiter", "fiches": ["visites-guidees"] },
+    { "question": "comment être sûr que ce n'est pas inventé", "fiches": ["reel-ou-imagine"] },
+    { "question": "qui a eu le prix Nobel pour les vaccins", "fiches": ["vaccins-arn-2020"] },
+    { "question": "on peut envoyer de l'argent avec un téléphone ?", "fiches": ["argent-mobile-2007"] },
+    { "question": "est-ce que le trou dans l'ozone se referme", "fiches": ["couche-ozone-2023", "futur-ozone-2040"] },
+    { "question": "quel robot s'est posé sur une comète", "fiches": ["philae-2014"] },
+    { "question": "combien de gens ont internet dans le monde", "fiches": ["internet-moitie-2018"] },
+    { "question": "où sont les toilettes du musée", "fiches": [] },
+    { "question": "où se trouve le parking du musée", "fiches": [] },
+    { "question": "qui a inventé l'avion", "fiches": [] },
+    { "question": "quand a-t-on marché sur la Lune", "fiches": [] },
+    { "question": "y a-t-il un vaccin contre le sida", "fiches": [] },
+    { "question": "combien coûte un billet pour Mars", "fiches": [] }
+  ]
+}

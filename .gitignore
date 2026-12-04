@@ -1,0 +1,9 @@
+tests/captures/
+__pycache__/
+*.gguf
+.venv/
+mesures/
+*.bin
+*.zip
+.impeccable/
+.DS_Store

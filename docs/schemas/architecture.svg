@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 340" role="img" aria-labelledby="t d" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" fill="#14201b">
+  <title id="t">Architecture du musée et de son guide Sésame</title>
+  <desc id="d">Sur l'appareil du visiteur : le musée et le guide Sésame lisent les mêmes fiches, gardées sur l'appareil. Internet ne sert qu'à la première visite. En option, un ordinateur du réseau local fournit une IA locale et la dictée.</desc>
+  <rect width="800" height="340" fill="#fbfaf6"/>
+
+  <!-- Internet : une seule fois -->
+  <rect x="170" y="12" width="200" height="30" rx="15" fill="#fff" stroke="#d9e2dc"/>
+  <text x="270" y="32" text-anchor="middle" font-size="13">Internet : une seule fois, 57 Ko</text>
+  <path d="M270 42v18" stroke="#46564e" stroke-width="1.5"/><path d="M265 54l5 7 5-7" fill="none" stroke="#46564e" stroke-width="1.5"/>
+
+  <!-- L'appareil du visiteur -->
+  <rect x="20" y="62" width="500" height="258" rx="18" fill="#fff" stroke="#d9e2dc"/>
+  <text x="40" y="92" font-size="16" font-weight="600">Sur l'appareil du visiteur</text>
+  <text x="40" y="112" font-size="13" fill="#46564e">tout fonctionne sans connexion après la première visite</text>
+
+  <rect x="40" y="132" width="140" height="104" rx="12" fill="#fbfaf6" stroke="#d9e2dc"/>
+  <text x="110" y="162" text-anchor="middle" font-size="15" font-weight="600">Le musée</text>
+  <text x="110" y="186" text-anchor="middle" font-size="12.5" fill="#46564e">5 salles</text>
+  <text x="110" y="204" text-anchor="middle" font-size="12.5" fill="#46564e">3 visites guidées</text>
+  <text x="110" y="222" text-anchor="middle" font-size="12.5" fill="#46564e">lecture à voix haute</text>
+
+  <rect x="200" y="132" width="140" height="104" rx="12" fill="#e9f4ee" stroke="#0b6e4f"/>
+  <text x="270" y="162" text-anchor="middle" font-size="15" font-weight="600" fill="#084c37">Les fiches</text>
+  <text x="270" y="186" text-anchor="middle" font-size="12.5" fill="#084c37">38, en 3 langues</text>
+  <text x="270" y="204" text-anchor="middle" font-size="12.5" fill="#084c37">sourcées, datées</text>
+  <text x="270" y="222" text-anchor="middle" font-size="12.5" fill="#084c37">réel ou imaginé</text>
+
+  <rect x="360" y="132" width="140" height="104" rx="12" fill="#fbfaf6" stroke="#d9e2dc"/>
+  <text x="430" y="162" text-anchor="middle" font-size="15" font-weight="600">Sésame, le guide</text>
+  <text x="430" y="186" text-anchor="middle" font-size="12.5" fill="#46564e">recherche locale</text>
+  <text x="430" y="204" text-anchor="middle" font-size="12.5" fill="#46564e">confiance et source</text>
+  <text x="430" y="222" text-anchor="middle" font-size="12.5" fill="#46564e">agit dans le musée</text>
+
+  <path d="M180 184h20M340 184h20" stroke="#0b6e4f" stroke-width="2"/>
+  <text x="270" y="262" text-anchor="middle" font-size="12.5" fill="#46564e">une seule source, lue par le musée et par le guide</text>
+  <text x="40" y="298" font-size="12.5" fill="#46564e">Service worker : musée, fiches et guide gardés sur l'appareil (259 Ko)</text>
+
+  <!-- Facultatif : réseau local -->
+  <rect x="560" y="62" width="220" height="258" rx="18" fill="none" stroke="#46564e" stroke-dasharray="6 5"/>
+  <text x="580" y="92" font-size="16" font-weight="600">Facultatif</text>
+  <text x="580" y="112" font-size="13" fill="#46564e">un ordinateur du réseau local,</text>
+  <text x="580" y="129" font-size="13" fill="#46564e">sans Internet</text>
+
+  <rect x="580" y="146" width="180" height="86" rx="12" fill="#fff" stroke="#d9e2dc"/>
+  <text x="670" y="172" text-anchor="middle" font-size="15" font-weight="600">IA locale</text>
+  <text x="670" y="194" text-anchor="middle" font-size="12.5" fill="#46564e">Granite 4.0 H Micro, 1,9 Go</text>
+  <text x="670" y="212" text-anchor="middle" font-size="12.5" fill="#46564e">seulement en cas de doute</text>
+
+  <rect x="580" y="244" width="180" height="58" rx="12" fill="#fff" stroke="#d9e2dc"/>
+  <text x="670" y="268" text-anchor="middle" font-size="15" font-weight="600">Dictée</text>
+  <text x="670" y="288" text-anchor="middle" font-size="12.5" fill="#46564e">whisper.cpp</text>
+
+  <path d="M500 184h72" stroke="#46564e" stroke-width="1.5" stroke-dasharray="5 4"/><path d="M566 179l8 5-8 5" fill="none" stroke="#46564e" stroke-width="1.5"/>
+</svg>

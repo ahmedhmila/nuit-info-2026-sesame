@@ -1,0 +1,17 @@
+# Vérifie le moteur de recherche et la base de fiches à chaque envoi (aucune dépendance à installer).
+name: tests
+on: [push, pull_request]
+jobs:
+  moteur-et-fiches:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: Tests du moteur (français, anglais, arabe, fiches réelles et imaginées)
+        run: node --test tests/moteur.test.js
+      - name: Vérification de la base de fiches
+        run: python3 outils/verifier_base.py
+      - name: Taille des composants
+        run: python3 outils/tailles.py

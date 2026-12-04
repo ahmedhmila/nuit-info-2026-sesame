@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 300" role="img" aria-labelledby="t d" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" fill="#14201b">
+  <title id="t">Le parcours d'une question posée au guide Sésame</title>
+  <desc id="d">La question est d'abord débarrassée des données personnelles, puis cherchée sur l'appareil. Trois issues : réponse fiable avec sa source ; doute, où l'IA locale désigne une fiche ou s'abstient ; rien trouvé, où le guide le dit et oriente vers une personne.</desc>
+  <rect width="800" height="300" fill="#fbfaf6"/>
+
+  <rect x="20" y="112" width="140" height="76" rx="12" fill="#fff" stroke="#d9e2dc"/>
+  <text x="90" y="142" text-anchor="middle" font-size="15" font-weight="600">Question</text>
+  <text x="90" y="163" text-anchor="middle" font-size="12.5" fill="#46564e">français, anglais, arabe</text>
+  <text x="90" y="179" text-anchor="middle" font-size="12.5" fill="#46564e">clavier ou voix</text>
+
+  <rect x="190" y="112" width="140" height="76" rx="12" fill="#fff" stroke="#d9e2dc"/>
+  <text x="260" y="142" text-anchor="middle" font-size="15" font-weight="600">Masquage</text>
+  <text x="260" y="163" text-anchor="middle" font-size="12.5" fill="#46564e">téléphone, e-mail,</text>
+  <text x="260" y="179" text-anchor="middle" font-size="12.5" fill="#46564e">IBAN retirés</text>
+
+  <rect x="360" y="112" width="150" height="76" rx="12" fill="#e9f4ee" stroke="#0b6e4f"/>
+  <text x="435" y="142" text-anchor="middle" font-size="15" font-weight="600" fill="#084c37">Recherche locale</text>
+  <text x="435" y="163" text-anchor="middle" font-size="12.5" fill="#084c37">sur l'appareil</text>
+  <text x="435" y="179" text-anchor="middle" font-size="12.5" fill="#084c37">0,12 ms, sans réseau</text>
+
+  <g stroke="#46564e" stroke-width="1.5" fill="none">
+    <path d="M160 150h22M330 150h22"/><path d="M176 145l8 5-8 5M346 145l8 5-8 5"/>
+    <path d="M510 150h20M530 150V58h22M530 150v92h22M530 150h22"/>
+    <path d="M546 53l8 5-8 5M546 145l8 5-8 5M546 237l8 5-8 5"/>
+  </g>
+
+  <rect x="560" y="20" width="220" height="76" rx="12" fill="#fff" stroke="#0b6e4f"/>
+  <text x="576" y="48" font-size="15" font-weight="600" fill="#084c37">Fiable</text>
+  <text x="576" y="68" font-size="12.5" fill="#46564e">la fiche et sa source,</text>
+  <text x="576" y="84" font-size="12.5" fill="#46564e">étiquetée réelle ou imaginée</text>
+
+  <rect x="560" y="112" width="220" height="76" rx="12" fill="#fff" stroke="#d9e2dc"/>
+  <text x="576" y="140" font-size="15" font-weight="600">Doute</text>
+  <text x="576" y="160" font-size="12.5" fill="#46564e">l'IA locale, si elle est là, désigne</text>
+  <text x="576" y="176" font-size="12.5" fill="#46564e">une fiche ou s'abstient</text>
+
+  <rect x="560" y="204" width="220" height="76" rx="12" fill="#fff5d9" stroke="#b98a1c" stroke-dasharray="6 5"/>
+  <text x="576" y="232" font-size="15" font-weight="600" fill="#6b4a00">Rien trouvé</text>
+  <text x="576" y="252" font-size="12.5" fill="#6b4a00">« je n'ai pas de fiche », ce que je</text>
+  <text x="576" y="268" font-size="12.5" fill="#6b4a00">sais faire, puis une personne</text>
+</svg>
